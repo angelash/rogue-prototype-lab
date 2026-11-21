@@ -1,5 +1,19 @@
 # 回收保洁队：Unity首次可玩候选
 
+## 当前版本 · 指向污物清扫 0.3.0
+
+指针指向污物即可看到名称、余量和刷头覆盖。按住左键在身边的碎屑上吸料、在水渍或顽渍上擦洗，松开便停；每次清洁仍走独立有成本的规则事务。按住移动到另一块相邻污砖可继续清洁。右键喷剂。点相邻净地砖走一步，Shift 点相邻污砖也可走上去；回到左前补给点点脚下出售桶里的材料。
+
+[操作、设备方案和验证记录](../../../../docs/development/proto-051/2026-11-21-direct-play.md)。
+
+在本工程目录运行以下 PowerShell 命令可重建 Windows 正式包。产出位于 `Builds/DirectPlay-0.3-Win64/`。
+
+```powershell
+& "D:\Program files\2022.3.62f3c1\Editor\Unity.exe" -batchmode -quit -projectPath $PWD.Path -executeMethod PrototypeBuild.Editor.ProjectBuilder.BuildWindows -logFile build-directplay.log
+```
+
+以下保留 v0.2 开发记录。
+
 版本：v0.2；日期：2026-10-10（Asia/Shanghai）。Unity2022.3.62f3c1，目标Windows x64普通Mono Strict/PC单机。用户授权逐个项目开发，本轮助手采用项目合同的首次纵切范围，只做051；候选已实现，Prepare成功、EditMode28/28通过，最终构建与相机证据已归档，原生操作和听感待验。分项结果见 [开发记录](../../../../docs/development/proto-051/2026-10-10-slice-01.md)。
 
 ## 范围与所有者

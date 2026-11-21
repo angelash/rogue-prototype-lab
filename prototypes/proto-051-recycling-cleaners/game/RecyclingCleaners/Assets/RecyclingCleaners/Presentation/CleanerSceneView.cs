@@ -67,15 +67,17 @@ namespace RecyclingCleaners
         {
             x = y = -1;
             if (camera == null || !camera.pixelRect.Contains(screenPoint)) return false;
-            RaycastHit[] hits = Physics.RaycastAll(camera.ScreenPointToRay(screenPoint), 50f);
-            Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
-            foreach (RaycastHit hit in hits)
-            {
-                CleanerCellPick pick = hit.collider.GetComponent<CleanerCellPick>();
-                if (pick == null) continue;
-                x = pick.X; y = pick.Y; return true;
-            }
-            return false;
+            // The tiled floor is continuous, including the narrow seams between its visible pads.
+            Ray ray = camera.ScreenPointToRay(screenPoint);
+            var plane = new Plane(Vector3.up, Vector3.up * (FloorTop + .12f));
+            if (!plane.Raycast(ray, out float distance)) return false;
+            Vector3 offset = ray.GetPoint(distance) - CellPosition(0, 0);
+            int column = Mathf.FloorToInt(offset.x / CellSize + .5f);
+            int row = Mathf.FloorToInt(offset.z / CellSize + .5f);
+            if (column < 0 || row < 0 || column >= Rules.Size || row >= Rules.Size) return false;
+            x = column;
+            y = row;
+            return true;
         }
 
         public void Render(Session session, int targetX, int targetY)

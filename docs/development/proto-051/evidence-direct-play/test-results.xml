@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="30" result="Passed" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-21 15:41:54Z" end-time="2026-11-21 15:41:56Z" duration="2.7692705">
+  <test-suite type="TestSuite" id="1000" name="Recycling Cleaners Prototype" fullname="Recycling Cleaners Prototype" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-11-21 15:41:54Z" end-time="2026-11-21 15:41:56Z" duration="2.769271" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1038" name="RecyclingCleaners.Tests.EditMode.dll" fullname="F:/workspace/rogue-prototype-lab/prototypes/proto-051-recycling-cleaners/game/RecyclingCleaners/Library/ScriptAssemblies/RecyclingCleaners.Tests.EditMode.dll" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.816649" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="71356" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+      <test-suite type="TestSuite" id="1039" name="RecyclingCleaners" fullname="RecyclingCleaners" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.814837" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+        <test-suite type="TestSuite" id="1040" name="Tests" fullname="RecyclingCleaners.Tests" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.813814" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+          <test-suite type="TestFixture" id="1001" name="DirectInteractionTests" fullname="RecyclingCleaners.Tests.DirectInteractionTests" classname="RecyclingCleaners.Tests.DirectInteractionTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.325482" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+            <test-case id="1002" name="ScreenStrokeOnStartingDebrisCleansAndStoresItsMaterial" fullname="RecyclingCleaners.Tests.DirectInteractionTests.ScreenStrokeOnStartingDebrisCleansAndStoresItsMaterial" methodname="ScreenStrokeOnStartingDebrisCleansAndStoresItsMaterial" classname="RecyclingCleaners.Tests.DirectInteractionTests" runstate="Runnable" seed="396239649" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.279377" asserts="0">
+              <properties />
+              <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=051 ok=True actions=79
+GAME_COMMAND project=051 ok=True frame=7 actions=79 dirt=17 ordinary=2 convertible=0 detergent=0 cash=6 reason=完成
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1003" name="InputBoundaryTests" fullname="RecyclingCleaners.Tests.InputBoundaryTests" classname="RecyclingCleaners.Tests.InputBoundaryTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.017893" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1004" name="RetryThenMoveInSameFrameCannotOverwriteFreshRound" fullname="RecyclingCleaners.Tests.InputBoundaryTests.RetryThenMoveInSameFrameCannotOverwriteFreshRound" methodname="RetryThenMoveInSameFrameCannotOverwriteFreshRound" classname="RecyclingCleaners.Tests.InputBoundaryTests" runstate="Runnable" seed="655253629" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.010376" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1005" name="ScenarioButtonCannotReplaceRoundAfterSameFrameCommand" fullname="RecyclingCleaners.Tests.InputBoundaryTests.ScenarioButtonCannotReplaceRoundAfterSameFrameCommand" methodname="ScenarioButtonCannotReplaceRoundAfterSameFrameCommand" classname="RecyclingCleaners.Tests.InputBoundaryTests" runstate="Runnable" seed="1069452057" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.003995" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1006" name="PersistenceTests" fullname="RecyclingCleaners.Tests.PersistenceTests" classname="RecyclingCleaners.Tests.PersistenceTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.300756" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1008" name="InterruptedMoveSaveLeavesOldCompleteCheckpoint" fullname="RecyclingCleaners.Tests.PersistenceTests.InterruptedMoveSaveLeavesOldCompleteCheckpoint" methodname="InterruptedMoveSaveLeavesOldCompleteCheckpoint" classname="RecyclingCleaners.Tests.PersistenceTests" runstate="Runnable" seed="404631963" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.057764" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1009" name="InvalidNewWalletNeverReplacesLegalRoom" fullname="RecyclingCleaners.Tests.PersistenceTests.InvalidNewWalletNeverReplacesLegalRoom" methodname="InvalidNewWalletNeverReplacesLegalRoom" classname="RecyclingCleaners.Tests.PersistenceTests" runstate="Runnable" seed="211131357" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.029017" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1010" name="RecoveryThenSaveDoesNotDestroySoleValidOldRoom" fullname="RecyclingCleaners.Tests.PersistenceTests.RecoveryThenSaveDoesNotDestroySoleValidOldRoom" methodname="RecoveryThenSaveDoesNotDestroySoleValidOldRoom" classname="RecyclingCleaners.Tests.PersistenceTests" runstate="Runnable" seed="624808547" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.174678" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1007" name="RestoredPlayerAndBudgetMatchCommittedAction" fullname="RecyclingCleaners.Tests.PersistenceTests.RestoredPlayerAndBudgetMatchCommittedAction" methodname="RestoredPlayerAndBudgetMatchCommittedAction" classname="RecyclingCleaners.Tests.PersistenceTests" runstate="Runnable" seed="1198604271" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.034300" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1011" name="SessionTests" fullname="RecyclingCleaners.Tests.SessionTests" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" testcasecount="23" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.160943" total="23" passed="23" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1025" name="AutomaticFilterWithoutExtraDurabilityFallsBackToOrdinaryVacuumAndCanRestock" fullname="RecyclingCleaners.Tests.SessionTests.AutomaticFilterWithoutExtraDurabilityFallsBackToOrdinaryVacuumAndCanRestock" methodname="AutomaticFilterWithoutExtraDurabilityFallsBackToOrdinaryVacuumAndCanRestock" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1417198204" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.005343" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1020" name="CLN_A01_OneRemainingSlotTakesOneUnitAndLeavesTheRestOnTheFloor" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A01_OneRemainingSlotTakesOneUnitAndLeavesTheRestOnTheFloor" methodname="CLN_A01_OneRemainingSlotTakesOneUnitAndLeavesTheRestOnTheFloor" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="2009308220" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.002181" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1019" name="CLN_A01_SmallBucketStopsAtActualCapacityWithoutDeletingResiduals" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A01_SmallBucketStopsAtActualCapacityWithoutDeletingResiduals" methodname="CLN_A01_SmallBucketStopsAtActualCapacityWithoutDeletingResiduals" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1397054604" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.006114" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1021" name="CLN_A02_AutomaticFilterUsesOldMaterialOnceAndFiniteDetergentWorksOnStubbornDirt" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A02_AutomaticFilterUsesOldMaterialOnceAndFiniteDetergentWorksOnStubbornDirt" methodname="CLN_A02_AutomaticFilterUsesOldMaterialOnceAndFiniteDetergentWorksOnStubbornDirt" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="333119721" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.007842" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1015" name="CLN_A02_NoFilterBasicBrushHasCompleteIndependentGoldenTrace" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A02_NoFilterBasicBrushHasCompleteIndependentGoldenTrace" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.008723" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1013" name="CLN_A02_NoFilterBasicBrushHasCompleteIndependentGoldenTrace(6)" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A02_NoFilterBasicBrushHasCompleteIndependentGoldenTrace(6)" methodname="CLN_A02_NoFilterBasicBrushHasCompleteIndependentGoldenTrace" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1067253690" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.004352" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1014" name="CLN_A02_NoFilterBasicBrushHasCompleteIndependentGoldenTrace(12)" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A02_NoFilterBasicBrushHasCompleteIndependentGoldenTrace(12)" methodname="CLN_A02_NoFilterBasicBrushHasCompleteIndependentGoldenTrace" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="2076595465" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.000932" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1022" name="CLN_A03_IdenticalConvertibleMaterialCanBeSoldOrConvertedWithoutDoubleReward" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A03_IdenticalConvertibleMaterialCanBeSoldOrConvertedWithoutDoubleReward" methodname="CLN_A03_IdenticalConvertibleMaterialCanBeSoldOrConvertedWithoutDoubleReward" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="156811386" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.003466" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1023" name="CLN_A04_BrushesHaveDifferentCoverageMaterialAndExplicitActionAndDurabilityCosts" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A04_BrushesHaveDifferentCoverageMaterialAndExplicitActionAndDurabilityCosts" methodname="CLN_A04_BrushesHaveDifferentCoverageMaterialAndExplicitActionAndDurabilityCosts" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1247551954" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.008022" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1024" name="CLN_A05_LastActionClearsBeforeBudgetExpiryAndRestoresWithoutExtraWork" fullname="RecyclingCleaners.Tests.SessionTests.CLN_A05_LastActionClearsBeforeBudgetExpiryAndRestoresWithoutExtraWork" methodname="CLN_A05_LastActionClearsBeforeBudgetExpiryAndRestoresWithoutExtraWork" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="490481665" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.055424" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1012" name="FloorStrokeCrossesTileSeamsAndStopsOutsideTheBoard" fullname="RecyclingCleaners.Tests.SessionTests.FloorStrokeCrossesTileSeamsAndStopsOutsideTheBoard" methodname="FloorStrokeCrossesTileSeamsAndStopsOutsideTheBoard" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="2113008438" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.003745" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1026" name="InvalidAndDuplicateCommandsNeverCleanOrSpendAndSnapshotIsIndependent" fullname="RecyclingCleaners.Tests.SessionTests.InvalidAndDuplicateCommandsNeverCleanOrSpendAndSnapshotIsIndependent" methodname="InvalidAndDuplicateCommandsNeverCleanOrSpendAndSnapshotIsIndependent" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="375794631" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.005855" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1037" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.036112" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1028" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;money&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;money&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="160250642" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.004271" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1029" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;free-clean&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;free-clean&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1147595485" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.004017" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1030" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;material&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;material&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="655966019" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.008166" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1031" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;capacity&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;capacity&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1996704083" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.000455" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1032" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;detergent&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;detergent&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1362794489" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.000359" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1033" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;budget&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;budget&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1161458624" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.003364" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1034" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;obstacle&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;obstacle&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="583927686" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.003777" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1035" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;event&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;event&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1361145213" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.007341" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1036" name="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;version&quot;)" fullname="RecyclingCleaners.Tests.SessionTests.RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers(&quot;version&quot;)" methodname="RestoreRejectsCorruptionBeyondShapeOrBalancedLedgers" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="616948672" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.000490" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1018" name="SeparatedLayoutAlsoHasReachableNoFilterBasicRoute" fullname="RecyclingCleaners.Tests.SessionTests.SeparatedLayoutAlsoHasReachableNoFilterBasicRoute" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.005640" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1016" name="SeparatedLayoutAlsoHasReachableNoFilterBasicRoute(6)" fullname="RecyclingCleaners.Tests.SessionTests.SeparatedLayoutAlsoHasReachableNoFilterBasicRoute(6)" methodname="SeparatedLayoutAlsoHasReachableNoFilterBasicRoute" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1266253114" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.002627" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1017" name="SeparatedLayoutAlsoHasReachableNoFilterBasicRoute(12)" fullname="RecyclingCleaners.Tests.SessionTests.SeparatedLayoutAlsoHasReachableNoFilterBasicRoute(12)" methodname="SeparatedLayoutAlsoHasReachableNoFilterBasicRoute" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="1825402869" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.000982" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1027" name="TwoLayoutsHaveSameFiniteContentsAndFailedBudgetRetryKeepsItsConfiguration" fullname="RecyclingCleaners.Tests.SessionTests.TwoLayoutsHaveSameFiniteContentsAndFailedBudgetRetryKeepsItsConfiguration" methodname="TwoLayoutsHaveSameFiniteContentsAndFailedBudgetRetryKeepsItsConfiguration" classname="RecyclingCleaners.Tests.SessionTests" runstate="Runnable" seed="235570536" result="Passed" start-time="2026-11-21 15:41:56Z" end-time="2026-11-21 15:41:56Z" duration="0.002065" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

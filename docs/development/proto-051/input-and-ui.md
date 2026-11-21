@@ -1,5 +1,7 @@
 # 051 回收保洁队：操作与界面合同
 
+2026-11-21 更新。Windows 0.3 的场景手势、键位与场景操作验收见[直接交互记录](2026-11-21-direct-play.md)。下文记录 0.2 按钮版。
+
 版本：v0.2；日期：2026-10-10（Asia/Shanghai）。当前为首次可玩候选操作合同，已只读核对本项目Core/Runtime操作；Prepare成功、真实EditMode28/28通过，最终构建与相机证据已归档。绑定入口 [工程README](../../../prototypes/proto-051-recycling-cleaners/game/RecyclingCleaners/README.md)，分项结果见 [开发记录](2026-10-10-slice-01.md)。规则/存储/输入适配通过不等于原生已验。
 
 ## 1. 世界、选择与目标
