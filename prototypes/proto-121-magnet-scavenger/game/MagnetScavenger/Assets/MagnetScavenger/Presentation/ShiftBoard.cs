@@ -25,6 +25,11 @@ namespace MagnetShift
         string previewHistory;
         ShiftResult cachedPreview;
         public bool Motion { get; set; } = true;
+        public enum Grip { None, Crane, Target, Tail }
+        public static readonly Rect Bounds = new Rect(24, 127, 795, 462);
+        public Grip Held { get; set; }
+        public Vector2 Pointer { get; set; }
+        public bool CanDrop { get; set; }
 
         public void Reset()
         {
@@ -32,6 +37,7 @@ namespace MagnetShift
             started = -10f;
             lastGame = null;
             cachedPreview = null;
+            Held = Grip.None;
         }
 
         public void Notify(ShiftGame game, ShiftAction action, ShiftResult committed)
@@ -43,11 +49,8 @@ namespace MagnetShift
             started = Time.unscaledTime;
         }
 
-        public void Draw(Rect bounds, ShiftGame game, Font font)
+        void Layout(Rect bounds, ShiftGame game)
         {
-            if (Event.current.type != EventType.Repaint || game == null) return;
-            if (car == null) BuildArt();
-            labels.font = font;
             float w = bounds.width, h = bounds.height;
             float footer = Mathf.Clamp(h * .078f, 24f, 36f);
             float inner = Mathf.Clamp(w * .044f, 18f, 37f);
@@ -56,6 +59,47 @@ namespace MagnetShift
             cw = Mathf.Min(ch * 1.23f, maxW / game.Level.Width);
             field = new Rect((w - cw * game.Level.Width) * .5f, (h - footer - ch * (game.Level.Height + 1.12f)) * .5f + ch * 1.12f,
                 cw * game.Level.Width, ch * game.Level.Height);
+        }
+
+        Rect Hopper(Vector2 carriage)
+        {
+            return new Rect(carriage.x + cw * .46f, carriage.y - ch * .26f, cw * .61f, ch * .56f);
+        }
+
+        public bool OverHopper(ShiftGame game, Vector2 point)
+        {
+            Layout(Bounds, game);
+            return Hopper(Center(game.CarX, -1)).Contains(point - Bounds.position);
+        }
+
+        public int RailColumn(ShiftGame game, Vector2 point)
+        {
+            Layout(Bounds, game);
+            Vector2 p = point - Bounds.position;
+            if (p.y < field.yMin-ch*1.12f || p.y > field.yMin+ch*.3f || p.x < field.xMin || p.x >= field.xMax) return -1;
+            return Mathf.FloorToInt((p.x-field.x)/cw);
+        }
+
+        public Grip Pick(ShiftGame game, Vector2 point)
+        {
+            Layout(Bounds, game);
+            Vector2 p = point - Bounds.position;
+            if (RailColumn(game, point) == game.CarX && Mathf.Abs(p.y-Center(game.CarX,-1).y)<ch*.52f) return Grip.Crane;
+            if (!field.Contains(p)) return Grip.None;
+            var cell = new ShiftCell(Mathf.FloorToInt((p.x-field.x)/cw), Mathf.FloorToInt((p.y-field.y)/ch));
+            if (game.Chain.Count > 0 && game.End == cell) return Grip.Tail;
+            var preview = game.Preview(ShiftAction.Pulse);
+            foreach (var rayCell in preview.Ray) if (rayCell == cell) return Grip.Target;
+            return Grip.None;
+        }
+
+        public void Draw(Rect bounds, ShiftGame game, Font font)
+        {
+            if (Event.current.type != EventType.Repaint || game == null) return;
+            if (car == null) BuildArt();
+            labels.font = font;
+            Layout(bounds, game);
+            float w = bounds.width, h = bounds.height, footer=Mathf.Clamp(h*.078f,24f,36f);
             if (lastGame != game || previewHistory != game.History || cachedPreview == null)
             {
                 cachedPreview = game.Preview(ShiftAction.Pulse);
@@ -78,6 +122,27 @@ namespace MagnetShift
             Assembly(game, slide);
             float trolleySize = Mathf.Min(cw * 1.25f, ch * 1.41f);
             Sprite(car, carriage + Vector2.up * ch * .045f, trolleySize);
+            Rect hopper = Hopper(carriage);
+            Fill(hopper.x-1, hopper.y, hopper.width+2, hopper.height, Held == Grip.Tail ? Gold : Steel);
+            Fill(hopper.x+3, hopper.y+4, hopper.width-6, hopper.height-7, Ink);
+            Label(hopper, "斗", Mathf.Clamp(ch*.25f, 12, 17), Held == Grip.Tail ? Gold : White);
+            Vector2 localPointer=Pointer-bounds.position;
+            if (Held==Grip.Tail && game.Chain.Count>0)
+            {
+                Sprite(parts[game.Chain[game.Chain.Count-1].Kind],localPointer,ch*.64f);
+                if(CanDrop) Bracket(hopper.center,hopper.height*.64f,2,Gold);
+            }
+            if (Held==Grip.Crane)
+            {
+                int column=RailColumn(game,Pointer);
+                if(column>=0 && column!=game.CarX)
+                {
+                    Vector2 slot=Center(column,-1);
+                    Bracket(slot,ch*.39f,3,CanDrop?Mint:SignalRed);
+                    Label(new Rect(slot.x-cw*.44f,slot.y-ch*.22f,cw*.88f,ch*.44f),
+                        Mathf.Abs(column-game.CarX)+"格",Mathf.Clamp(ch*.22f,12,16),White);
+                }
+            }
             if (elapsed < .28f && movingPart != null) Animate(game, carriage, elapsed / .28f);
             Legend(w, h, footer);
             GUI.EndGroup();
@@ -265,7 +330,7 @@ namespace MagnetShift
             else if (lastAction == ShiftAction.Unload)
             {
                 start = Center(previousEnd.X, previousEnd.Y);
-                end = carriage;
+                end = Hopper(carriage).center;
             }
             else return;
             float s = Mathf.Min(cw, ch);

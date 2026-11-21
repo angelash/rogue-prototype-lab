@@ -1,8 +1,8 @@
 # 121 磁铁拾荒者
 
-当前可玩版为 **《磁铁拾荒者 · 夜班》1.0**（2026-11-21），Windows x64 离线单机。沿横轨移动吊车，吸来的铁件会接在链尾。用长杆够到井底，用弯头绕过横梁，把订单件卸进吊车的回收斗。五张手工工单随交货解锁。
+当前可玩版为 **《磁铁拾荒者 · 夜班》1.1**（2026-11-21），Windows x64 离线单机。沿横轨拖动吊车，点磁线尽头的铁件吸取，抓住链尾拖进随车料斗。用长杆够到井底，用弯头绕过横梁。五张手工工单随交货解锁。
 
-- [整包 ZIP](Builds/MagnetScavenger-NightShift-1.0-Win64.zip)（本机构建产物）。解压整个目录，双击 `MagnetScavenger.exe`。
+- [整包 ZIP](Builds/MagnetScavenger-NightShift-1.1-Win64.zip)（本机构建产物）。解压整个目录，双击 `MagnetScavenger.exe`。[本版操作与验收](../../docs/development/proto-121/2026-11-21-direct-input.md)。
 - [新版设计与原案复核](../../docs/design/first-batch/proto-121-magnet-scavenger/night-shift.md) · [开发合同](DEVELOPMENT.md) · [构建和实测](../../docs/development/proto-121/2026-11-21-night-shift.md) · [源码与重建](game/MagnetScavenger/README.md)
 - A/D 或左右键横移，空格吸取，回车卸下链尾。Z 撤销，H 提示一步，R 重开，Esc 查工单和保存退出。界面也可用鼠标完成。每步自动保存。
 

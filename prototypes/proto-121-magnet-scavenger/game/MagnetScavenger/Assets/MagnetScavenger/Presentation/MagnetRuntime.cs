@@ -20,6 +20,9 @@ namespace MagnetScavenger
         int selected, lastActionFrame = -1;
         string note, storageError;
         bool recoveryWarning;
+        Vector2 press;
+        string gripHistory, slideReason;
+        int previewColumn = -1;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         static void Bootstrap()
@@ -145,6 +148,57 @@ namespace MagnetScavenger
         }
         void Quit() { Save(); if (storageError == null) Application.Quit(); }
 
+        void OnApplicationFocus(bool focused) { if (!focused) CancelGrip(); }
+        void CancelGrip() { board.Held = ShiftBoard.Grip.None; previewColumn = -1; board.CanDrop = false; }
+
+        void HandleRig()
+        {
+            ProcessRigPointer(Input.mousePosition,Input.GetMouseButtonDown(0),Input.GetMouseButtonUp(0),Input.GetMouseButtonDown(1));
+        }
+
+        public void ProcessRigPointer(Vector2 pixel,bool pressed,bool released,bool cancel)
+        {
+            float scale = Mathf.Min(Screen.width / 1280f, Screen.height / 720f);
+            Vector2 point = new Vector2((pixel.x-(Screen.width-1280*scale)/2)/scale,
+                (Screen.height-pixel.y-(Screen.height-720*scale)/2)/scale);
+            board.Pointer = point;
+            if (cancel) { CancelGrip(); return; }
+            if (pressed)
+            {
+                board.Held = board.Pick(game,point);
+                gripHistory = game.History;
+                press = point;
+                previewColumn = -1;
+            }
+            var grip = board.Held;
+            if (grip == ShiftBoard.Grip.None) return;
+            if (game.History != gripHistory) { CancelGrip(); return; }
+            int col = board.RailColumn(game,point);
+            if (grip == ShiftBoard.Grip.Crane && col != previewColumn)
+            {
+                previewColumn = col;
+                board.CanDrop = game.CanSlideTo(col, out slideReason);
+            }
+            if (grip == ShiftBoard.Grip.Tail) board.CanDrop = board.OverHopper(game,point);
+            if (!released) return;
+            bool allowed = board.CanDrop;
+            CancelGrip();
+            if (grip == ShiftBoard.Grip.Tail && allowed) Act(ShiftAction.Unload);
+            if (grip == ShiftBoard.Grip.Target && (point-press).sqrMagnitude < 144 && board.Pick(game,point) == grip)
+                Act(ShiftAction.Pulse);
+            if (grip != ShiftBoard.Grip.Crane || col < 0 || col == game.CarX) return;
+            if (!allowed) { note=slideReason; sound.Play("miss"); return; }
+            var dir = col < game.CarX ? ShiftAction.Left : ShiftAction.Right;
+            ShiftResult result = null;
+            while (game.CarX != col) result = game.Act(dir);
+            board.Notify(game,dir,result);
+            note="吊车停在第 "+(col+1)+" 列。";
+            sound.Play(game.Lost ? "miss" : "ui_confirm");
+            lastActionFrame = Time.frameCount;
+            Save();
+            Debug.Log("SHIFT_SLIDE level="+game.Level.Id+" column="+col+" moves="+game.History);
+        }
+
         void Update()
         {
             if (game == null) return;
@@ -171,9 +225,9 @@ namespace MagnetScavenger
                 else if (Input.GetKeyDown(KeyCode.Q)) Quit();
                 return;
             }
-            if (escape || Input.GetKeyDown(KeyCode.Tab)) { Ledger(); return; }
+            if (escape || Input.GetKeyDown(KeyCode.Tab)) { CancelGrip(); Ledger(); return; }
             if (Input.GetKeyDown(KeyCode.Z) || Input.GetKeyDown(KeyCode.Backspace)) { Undo(); return; }
-            if (Input.GetKeyDown(KeyCode.R)) { page = Page.Reset; return; }
+            if (Input.GetKeyDown(KeyCode.R)) { CancelGrip(); page = Page.Reset; return; }
             if (Input.GetKeyDown(KeyCode.H)) { Hint(); return; }
             if (game.Won) { if (enter) Advance(); return; }
             if (game.Lost) { if (enter) Undo(); return; }
@@ -181,6 +235,8 @@ namespace MagnetScavenger
             else if (right) Act(ShiftAction.Right);
             else if (Input.GetKeyDown(KeyCode.Space)) Act(ShiftAction.Pulse);
             else if (enter || Input.GetKeyDown(KeyCode.X)) Act(ShiftAction.Unload);
+            if (!game.Won && !game.Lost) HandleRig();
+            else CancelGrip();
         }
 
         void OnDestroy() { board.Dispose(); }

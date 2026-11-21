@@ -328,6 +328,22 @@ namespace MagnetShift
             return true;
         }
 
+        // A rail drag is one gesture but still spends one move per crossed column.
+        // Check the whole requested path before spending the first unit of power.
+        public bool CanSlideTo(int column, out string reason)
+        {
+            reason = null;
+            if (column < 0 || column >= Level.Width || column == CarX) return false;
+            if (!TryRestore(Level, History, out var trial)) throw new InvalidOperationException("吊车轨迹无法重放");
+            var direction = column < CarX ? ShiftAction.Left : ShiftAction.Right;
+            while (trial.CarX != column)
+            {
+                var step = trial.Act(direction);
+                if (!step.Legal) { reason = step.Message; return false; }
+            }
+            return true;
+        }
+
         public static bool TryRestore(ShiftLevel level, string history, out ShiftGame restored)
         {
             restored = null;

@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="69" result="Passed" total="69" passed="69" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-21 15:42:04Z" end-time="2026-11-21 15:42:08Z" duration="3.6011279">
+  <test-suite type="TestSuite" id="1000" name="Magnet Scavenger Night Shift" fullname="Magnet Scavenger Night Shift" runstate="Runnable" testcasecount="69" result="Passed" start-time="2026-11-21 15:42:04Z" end-time="2026-11-21 15:42:08Z" duration="3.601128" total="69" passed="69" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1079" name="MagnetScavenger.Tests.EditMode.dll" fullname="F:/workspace/rogue-prototype-lab/prototypes/proto-121-magnet-scavenger/game/MagnetScavenger/Library/ScriptAssemblies/MagnetScavenger.Tests.EditMode.dll" runstate="Runnable" testcasecount="69" result="Passed" start-time="2026-11-21 15:42:05Z" end-time="2026-11-21 15:42:08Z" duration="2.371572" total="69" passed="69" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="88360" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+      <test-suite type="TestSuite" id="1082" name="MagnetScavenger" fullname="MagnetScavenger" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-11-21 15:42:05Z" end-time="2026-11-21 15:42:07Z" duration="1.276715" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+        <test-suite type="TestSuite" id="1083" name="Tests" fullname="MagnetScavenger.Tests" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-11-21 15:42:05Z" end-time="2026-11-21 15:42:07Z" duration="1.272546" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1040" name="PersistenceTests" fullname="MagnetScavenger.Tests.PersistenceTests" classname="MagnetScavenger.Tests.PersistenceTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-21 15:42:05Z" end-time="2026-11-21 15:42:05Z" duration="0.044477" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1042" name="InterruptedSaveLeavesOldCompleteChain" fullname="MagnetScavenger.Tests.PersistenceTests.InterruptedSaveLeavesOldCompleteChain" methodname="InterruptedSaveLeavesOldCompleteChain" classname="MagnetScavenger.Tests.PersistenceTests" runstate="Runnable" seed="1551681337" result="Passed" start-time="2026-11-21 15:41:59Z" end-time="2026-11-21 15:41:59Z" duration="0.413098" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1043" name="InvalidNewWalletNeverReplacesLegalOwnership" fullname="MagnetScavenger.Tests.PersistenceTests.InvalidNewWalletNeverReplacesLegalOwnership" methodname="InvalidNewWalletNeverReplacesLegalOwnership" classname="MagnetScavenger.Tests.PersistenceTests" runstate="Runnable" seed="1839198612" result="Passed" start-time="2026-11-21 15:41:59Z" end-time="2026-11-21 15:41:59Z" duration="0.041917" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1044" name="RecoveryThenSavePreservesOnlyValidOldChain" fullname="MagnetScavenger.Tests.PersistenceTests.RecoveryThenSavePreservesOnlyValidOldChain" methodname="RecoveryThenSavePreservesOnlyValidOldChain" classname="MagnetScavenger.Tests.PersistenceTests" runstate="Runnable" seed="310107753" result="Passed" start-time="2026-11-21 15:41:59Z" end-time="2026-11-21 15:41:59Z" duration="0.173320" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1041" name="RestoredGeometryAndEnergyMatchCommittedAction" fullname="MagnetScavenger.Tests.PersistenceTests.RestoredGeometryAndEnergyMatchCommittedAction" methodname="RestoredGeometryAndEnergyMatchCommittedAction" classname="MagnetScavenger.Tests.PersistenceTests" runstate="Runnable" seed="260638539" result="Passed" start-time="2026-11-21 15:41:59Z" end-time="2026-11-21 15:42:00Z" duration="0.050749" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1045" name="RigPointerTests" fullname="MagnetScavenger.Tests.RigPointerTests" classname="MagnetScavenger.Tests.RigPointerTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-21 15:42:05Z" end-time="2026-11-21 15:42:06Z" duration="0.676219" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1046" name="WinFirstTicketWithProjectedPointerAndRemovableGrip" fullname="MagnetScavenger.Tests.RigPointerTests.WinFirstTicketWithProjectedPointerAndRemovableGrip" methodname="WinFirstTicketWithProjectedPointerAndRemovableGrip" classname="MagnetScavenger.Tests.RigPointerTests" runstate="Runnable" seed="1307503601" result="Passed" start-time="2026-11-21 15:42:05Z" end-time="2026-11-21 15:42:06Z" duration="0.656017" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SHIFT_SLIDE level=shaft column=4 moves=R
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SHIFT_SLIDE level=shaft column=3 moves=RL
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SHIFT_ACTION level=shaft moves=RLP delivered=0 won=False lost=False
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SHIFT_ACTION level=shaft moves=RLPP delivered=0 won=False lost=False
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SHIFT_ACTION level=shaft moves=RLPPU delivered=1 won=True lost=False
+SCENE_INPUT_QA 121 drag-out, drag-back, rod, core, cancel, unload; moves=RLPPU
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1047" name="SessionTests" fullname="MagnetScavenger.Tests.SessionTests" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:07Z" duration="0.472664" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1051" name="A01RetainedRodChangesUniqueEndAndActualReachAtSameRoot" fullname="MagnetScavenger.Tests.SessionTests.A01RetainedRodChangesUniqueEndAndActualReachAtSameRoot" methodname="A01RetainedRodChangesUniqueEndAndActualReachAtSameRoot" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1300230032" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.129432" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1054" name="A02OverweightFirstHeavyNeverJumpsToShortBehind" fullname="MagnetScavenger.Tests.SessionTests.A02OverweightFirstHeavyNeverJumpsToShortBehind" methodname="A02OverweightFirstHeavyNeverJumpsToShortBehind" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1097990795" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.021514" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1056" name="A03SellRemovedToolCannotExtendOrGiveRepeatedMoney" fullname="MagnetScavenger.Tests.SessionTests.A03SellRemovedToolCannotExtendOrGiveRepeatedMoney" methodname="A03SellRemovedToolCannotExtendOrGiveRepeatedMoney" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="861837640" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.010975" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1059" name="A04MiddleDetachStoresWholeSuffixAndReattachHasRealCost" fullname="MagnetScavenger.Tests.SessionTests.A04MiddleDetachStoresWholeSuffixAndReattachHasRealCost" methodname="A04MiddleDetachStoresWholeSuffixAndReattachHasRealCost" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="919535216" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.024893" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1061" name="A05NarrowGapRequiresActualShorteningBeforeMovingIntoWallRow" fullname="MagnetScavenger.Tests.SessionTests.A05NarrowGapRequiresActualShorteningBeforeMovingIntoWallRow" methodname="A05NarrowGapRequiresActualShorteningBeforeMovingIntoWallRow" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="865769595" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.010928" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1065" name="BlockedRootAndUnknownCommandsLeaveWholeStateAndEnergyUnchanged" fullname="MagnetScavenger.Tests.SessionTests.BlockedRootAndUnknownCommandsLeaveWholeStateAndEnergyUnchanged" methodname="BlockedRootAndUnknownCommandsLeaveWholeStateAndEnergyUnchanged" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1416955690" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.006346" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1066" name="CompletedSnapshotRestoreIsValidAndRetryStartsSameOrderWithFreshOwnership" fullname="MagnetScavenger.Tests.SessionTests.CompletedSnapshotRestoreIsValidAndRetryStartsSameOrderWithFreshOwnership" methodname="CompletedSnapshotRestoreIsValidAndRetryStartsSameOrderWithFreshOwnership" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1214775855" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.018832" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1052" name="ElbowChangesExitDirectionAndNextConnectorGeometry" fullname="MagnetScavenger.Tests.SessionTests.ElbowChangesExitDirectionAndNextConnectorGeometry" methodname="ElbowChangesExitDirectionAndNextConnectorGeometry" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="2040422469" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.013013" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1064" name="FinalEffectiveSaleCompletesOrderBeforeEnergyDeadline" fullname="MagnetScavenger.Tests.SessionTests.FinalEffectiveSaleCompletesOrderBeforeEnergyDeadline" methodname="FinalEffectiveSaleCompletesOrderBeforeEnergyDeadline" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="2082327378" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.021863" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1078" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" testcasecount="9" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.055658" total="9" passed="9" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1069" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;energy&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;energy&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="897951446" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.014068" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1070" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;wallet&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;wallet&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="710003575" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.004286" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1071" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;ownership&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;ownership&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="2056542886" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.001218" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1072" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;end&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;end&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="486837734" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.004021" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1073" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;order&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;order&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="532999152" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.006448" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1074" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;phase&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;phase&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1411138743" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.011038" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1075" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;version&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;version&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="624455828" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.000955" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1076" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;cells&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;cells&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1765074199" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.002897" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1077" name="ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;args&quot;)" fullname="MagnetScavenger.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejectedByProductionReplay(&quot;args&quot;)" methodname="ForgedOrPartialSnapshotsAreRejectedByProductionReplay" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="333321442" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.001953" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1050" name="HeavyEmptyHeadGoldenHasIndependent39EnergyAnd22Wallet" fullname="MagnetScavenger.Tests.SessionTests.HeavyEmptyHeadGoldenHasIndependent39EnergyAnd22Wallet" methodname="HeavyEmptyHeadGoldenHasIndependent39EnergyAnd22Wallet" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="439200474" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:06Z" duration="0.013583" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1063" name="InsufficientDetachRejectsWholeSuffixThenRealLastSaleCanFailOrder" fullname="MagnetScavenger.Tests.SessionTests.InsufficientDetachRejectsWholeSuffixThenRealLastSaleCanFailOrder" methodname="InsufficientDetachRejectsWholeSuffixThenRealLastSaleCanFailOrder" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="498670814" result="Passed" start-time="2026-11-21 15:42:06Z" end-time="2026-11-21 15:42:07Z" duration="0.028582" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1060" name="MiddleSaleAndOutsideDepotDetachAreRefusedAsWholeTransactions" fullname="MagnetScavenger.Tests.SessionTests.MiddleSaleAndOutsideDepotDetachAreRefusedAsWholeTransactions" methodname="MiddleSaleAndOutsideDepotDetachAreRefusedAsWholeTransactions" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="714673670" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.005372" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1048" name="PartsChainGoldenHasIndependent12EnergyAnd15Wallet" fullname="MagnetScavenger.Tests.SessionTests.PartsChainGoldenHasIndependent12EnergyAnd15Wallet" methodname="PartsChainGoldenHasIndependent12EnergyAnd15Wallet" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1567602069" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.005668" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1049" name="PartsEmptyHeadGoldenDoesNotRequireRetainedTool" fullname="MagnetScavenger.Tests.SessionTests.PartsEmptyHeadGoldenDoesNotRequireRetainedTool" methodname="PartsEmptyHeadGoldenDoesNotRequireRetainedTool" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="101572534" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.029273" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1057" name="PendingMayMoveRotateButNeverExtendReAttractOrBypassDisposition" fullname="MagnetScavenger.Tests.SessionTests.PendingMayMoveRotateButNeverExtendReAttractOrBypassDisposition" methodname="PendingMayMoveRotateButNeverExtendReAttractOrBypassDisposition" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="195438939" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.005073" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1067" name="PendingRestoreAndDuplicateIdentityGiveNoNewMoneyOrEnergy" fullname="MagnetScavenger.Tests.SessionTests.PendingRestoreAndDuplicateIdentityGiveNoNewMoneyOrEnergy" methodname="PendingRestoreAndDuplicateIdentityGiveNoNewMoneyOrEnergy" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="289289081" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.008840" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1058" name="PendingSaleOutsideDepotRemainsOwnedWithoutMoneyOrOrderProgress" fullname="MagnetScavenger.Tests.SessionTests.PendingSaleOutsideDepotRemainsOwnedWithoutMoneyOrOrderProgress" methodname="PendingSaleOutsideDepotRemainsOwnedWithoutMoneyOrOrderProgress" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="2338356" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.007887" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1053" name="RootRotationMovesEntireLockedRodAndRootMovementPreservesRelativeShape" fullname="MagnetScavenger.Tests.SessionTests.RootRotationMovesEntireLockedRodAndRootMovementPreservesRelativeShape" methodname="RootRotationMovesEntireLockedRodAndRootMovementPreservesRelativeShape" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="920152323" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.012992" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1068" name="SnapshotAndPreviewNestedArraysAreDeepCopies" fullname="MagnetScavenger.Tests.SessionTests.SnapshotAndPreviewNestedArraysAreDeepCopies" methodname="SnapshotAndPreviewNestedArraysAreDeepCopies" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1864076560" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.003337" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1062" name="StorageAttachRechecksWeightAndRefusedAttemptKeepsBothOwners" fullname="MagnetScavenger.Tests.SessionTests.StorageAttachRechecksWeightAndRefusedAttemptKeepsBothOwners" methodname="StorageAttachRechecksWeightAndRefusedAttemptKeepsBothOwners" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1484250662" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.012653" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1055" name="WallStopsRayBeforeBehindItemAndNoEnergyIsCharged" fullname="MagnetScavenger.Tests.SessionTests.WallStopsRayBeforeBehindItemAndNoEnergyIsCharged" methodname="WallStopsRayBeforeBehindItemAndNoEnergyIsCharged" classname="MagnetScavenger.Tests.SessionTests" runstate="Runnable" seed="1721324670" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.012392" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+      <test-suite type="TestSuite" id="1080" name="MagnetShift" fullname="MagnetShift" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:08Z" duration="1.090239" total="34" passed="34" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1081" name="Tests" fullname="MagnetShift.Tests" runstate="Runnable" testcasecount="34" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:08Z" duration="1.078326" total="34" passed="34" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="ShiftGameTests" fullname="MagnetShift.Tests.ShiftGameTests" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" testcasecount="13" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.066034" total="13" passed="13" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1009" name="AttachedChainAlsoShieldsTheRayAfterThreeTurns" fullname="MagnetShift.Tests.ShiftGameTests.AttachedChainAlsoShieldsTheRayAfterThreeTurns" methodname="AttachedChainAlsoShieldsTheRayAfterThreeTurns" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="842606725" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.008860" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1003" name="DragCannotCarryADeadCranePastItsLastUnitOfPower" fullname="MagnetShift.Tests.ShiftGameTests.DragCannotCarryADeadCranePastItsLastUnitOfPower" methodname="DragCannotCarryADeadCranePastItsLastUnitOfPower" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="1953524032" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.000803" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1002" name="DragToColumnChecksEveryCrossedCellAndNeverSpendsPowerOnPreview" fullname="MagnetShift.Tests.ShiftGameTests.DragToColumnChecksEveryCrossedCellAndNeverSpendsPowerOnPreview" methodname="DragToColumnChecksEveryCrossedCellAndNeverSpendsPowerOnPreview" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="2088107383" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.000794" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1008" name="ElbowTurnsRayFromItsSocketAndUnloadingRestoresHeading" fullname="MagnetShift.Tests.ShiftGameTests.ElbowTurnsRayFromItsSocketAndUnloadingRestoresHeading" methodname="ElbowTurnsRayFromItsSocketAndUnloadingRestoresHeading" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="1321918661" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.002489" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1012" name="EmptyBudgetLosesBeforeDeliveryAndCanBeUndoneOrRestarted" fullname="MagnetShift.Tests.ShiftGameTests.EmptyBudgetLosesBeforeDeliveryAndCanBeUndoneOrRestarted" methodname="EmptyBudgetLosesBeforeDeliveryAndCanBeUndoneOrRestarted" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="1417488510" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001223" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1004" name="FoldedRodExtendsTwoCellsAndReachesTheDeepOrder" fullname="MagnetShift.Tests.ShiftGameTests.FoldedRodExtendsTwoCellsAndReachesTheDeepOrder" methodname="FoldedRodExtendsTwoCellsAndReachesTheDeepOrder" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="1599346600" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.003992" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1014" name="LevelCopiesSourceAndRejectsAmbiguousMaps" fullname="MagnetShift.Tests.ShiftGameTests.LevelCopiesSourceAndRejectsAmbiguousMaps" methodname="LevelCopiesSourceAndRejectsAmbiguousMaps" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="274634715" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.007927" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1011" name="OnlyMarkedCopyCountsAndUndoRestoresTheExactSale" fullname="MagnetShift.Tests.ShiftGameTests.OnlyMarkedCopyCountsAndUndoRestoresTheExactSale" methodname="OnlyMarkedCopyCountsAndUndoRestoresTheExactSale" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="326261351" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001055" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1005" name="OverweightFirstPieceBlocksLaterTargetAndCostsNoStep" fullname="MagnetShift.Tests.ShiftGameTests.OverweightFirstPieceBlocksLaterTargetAndCostsNoStep" methodname="OverweightFirstPieceBlocksLaterTargetAndCostsNoStep" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="33908273" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.002629" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1013" name="ReplayRejectsInvalidHistoryAndPreservesUndoOrderOnValidHistory" fullname="MagnetShift.Tests.ShiftGameTests.ReplayRejectsInvalidHistoryAndPreservesUndoOrderOnValidHistory" methodname="ReplayRejectsInvalidHistoryAndPreservesUndoOrderOnValidHistory" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="1511262384" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.020029" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1010" name="SellingToolShortensChainAndLetsCarriagePassWall" fullname="MagnetShift.Tests.ShiftGameTests.SellingToolShortensChainAndLetsCarriagePassWall" methodname="SellingToolShortensChainAndLetsCarriagePassWall" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="1580174343" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001275" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1006" name="UnfoldingCannotPushThroughSecondLoosePiece" fullname="MagnetShift.Tests.ShiftGameTests.UnfoldingCannotPushThroughSecondLoosePiece" methodname="UnfoldingCannotPushThroughSecondLoosePiece" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="684741712" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001024" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1007" name="WallStopsRayBeforeTarget" fullname="MagnetShift.Tests.ShiftGameTests.WallStopsRayBeforeTarget" methodname="WallStopsRayBeforeTarget" classname="MagnetShift.Tests.ShiftGameTests" runstate="Runnable" seed="1507145416" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.005370" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1015" name="ShiftLevelsTests" fullname="MagnetShift.Tests.ShiftLevelsTests" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.691683" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1032" name="AdviceMatchesAllReachableOrderStates" fullname="MagnetShift.Tests.ShiftLevelsTests.AdviceMatchesAllReachableOrderStates" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.614655" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1027" name="AdviceMatchesAllReachableOrderStates(0,66,22)" fullname="MagnetShift.Tests.ShiftLevelsTests.AdviceMatchesAllReachableOrderStates(0,66,22)" methodname="AdviceMatchesAllReachableOrderStates" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="313843376" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.022287" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1028" name="AdviceMatchesAllReachableOrderStates(1,189,49)" fullname="MagnetShift.Tests.ShiftLevelsTests.AdviceMatchesAllReachableOrderStates(1,189,49)" methodname="AdviceMatchesAllReachableOrderStates" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="685197148" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.070413" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1029" name="AdviceMatchesAllReachableOrderStates(2,217,36)" fullname="MagnetShift.Tests.ShiftLevelsTests.AdviceMatchesAllReachableOrderStates(2,217,36)" methodname="AdviceMatchesAllReachableOrderStates" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="1495565846" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.149254" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1030" name="AdviceMatchesAllReachableOrderStates(3,253,55)" fullname="MagnetShift.Tests.ShiftLevelsTests.AdviceMatchesAllReachableOrderStates(3,253,55)" methodname="AdviceMatchesAllReachableOrderStates" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="1340914087" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.100962" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1031" name="AdviceMatchesAllReachableOrderStates(4,341,87)" fullname="MagnetShift.Tests.ShiftLevelsTests.AdviceMatchesAllReachableOrderStates(4,341,87)" methodname="AdviceMatchesAllReachableOrderStates" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="176015309" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.237495" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1026" name="AdviceSearchLimitCannotBeReportedAsAnUnsolvableOrder" fullname="MagnetShift.Tests.ShiftLevelsTests.AdviceSearchLimitCannotBeReportedAsAnUnsolvableOrder" methodname="AdviceSearchLimitCannotBeReportedAsAnUnsolvableOrder" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="1732765878" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.000831" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1025" name="BlindPocketTakesTheCoreFromBelowTheLid" fullname="MagnetShift.Tests.ShiftLevelsTests.BlindPocketTakesTheCoreFromBelowTheLid" methodname="BlindPocketTakesTheCoreFromBelowTheLid" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="1988272595" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001706" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1023" name="GantryRequiresSellingTheRodToCrossAfterTheDeepPick" fullname="MagnetShift.Tests.ShiftLevelsTests.GantryRequiresSellingTheRodToCrossAfterTheDeepPick" methodname="GantryRequiresSellingTheRodToCrossAfterTheDeepPick" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="2092260435" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001237" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1021" name="HandRoutedOrdersAndShortestHintsReachTheSameDeadline" fullname="MagnetShift.Tests.ShiftLevelsTests.HandRoutedOrdersAndShortestHintsReachTheSameDeadline" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.034362" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1016" name="HandRoutedOrdersAndShortestHintsReachTheSameDeadline(0,&quot;PPU&quot;,1,5)" fullname="MagnetShift.Tests.ShiftLevelsTests.HandRoutedOrdersAndShortestHintsReachTheSameDeadline(0,&quot;PPU&quot;,1,5)" methodname="HandRoutedOrdersAndShortestHintsReachTheSameDeadline" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="474995595" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001709" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1017" name="HandRoutedOrdersAndShortestHintsReachTheSameDeadline(1,&quot;PRPPU&quot;,1,5)" fullname="MagnetShift.Tests.ShiftLevelsTests.HandRoutedOrdersAndShortestHintsReachTheSameDeadline(1,&quot;PRPPU&quot;,1,5)" methodname="HandRoutedOrdersAndShortestHintsReachTheSameDeadline" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="2099529666" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001451" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1018" name="HandRoutedOrdersAndShortestHintsReachTheSameDeadline(2,&quot;PPUURRRRRPU&quot;,2,2)" fullname="MagnetShift.Tests.ShiftLevelsTests.HandRoutedOrdersAndShortestHintsReachTheSameDeadline(2,&quot;PPUURRRRRPU&quot;,2,2)" methodname="HandRoutedOrdersAndShortestHintsReachTheSameDeadline" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="546090146" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.015490" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1019" name="HandRoutedOrdersAndShortestHintsReachTheSameDeadline(3,&quot;PRRPUU&quot;,2,5)" fullname="MagnetShift.Tests.ShiftLevelsTests.HandRoutedOrdersAndShortestHintsReachTheSameDeadline(3,&quot;PRRPUU&quot;,2,5)" methodname="HandRoutedOrdersAndShortestHintsReachTheSameDeadline" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="1088822142" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.002414" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1020" name="HandRoutedOrdersAndShortestHintsReachTheSameDeadline(4,&quot;PRRPPPUUUU&quot;,2,6)" fullname="MagnetShift.Tests.ShiftLevelsTests.HandRoutedOrdersAndShortestHintsReachTheSameDeadline(4,&quot;PRRPPPUUUU&quot;,2,6)" methodname="HandRoutedOrdersAndShortestHintsReachTheSameDeadline" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="606319756" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.008783" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1033" name="OrderIdsAreUniqueSaveKeys" fullname="MagnetShift.Tests.ShiftLevelsTests.OrderIdsAreUniqueSaveKeys" methodname="OrderIdsAreUniqueSaveKeys" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="923399196" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001347" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1024" name="ScalesPayingTheShortPlateEarlyLeavesNoToolWithinTheLoadLimit" fullname="MagnetShift.Tests.ShiftLevelsTests.ScalesPayingTheShortPlateEarlyLeavesNoToolWithinTheLoadLimit" methodname="ScalesPayingTheShortPlateEarlyLeavesNoToolWithinTheLoadLimit" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="1226529403" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.025600" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1022" name="ShaftRodIsTheOnlyBridgeToTheCore" fullname="MagnetShift.Tests.ShiftLevelsTests.ShaftRodIsTheOnlyBridgeToTheCore" methodname="ShaftRodIsTheOnlyBridgeToTheCore" classname="MagnetShift.Tests.ShiftLevelsTests" runstate="Runnable" seed="163385578" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:07Z" duration="0.001198" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1034" name="ShiftProgressTests" fullname="MagnetShift.Tests.ShiftProgressTests" classname="MagnetShift.Tests.ShiftProgressTests" runstate="Runnable" testcasecount="5" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:08Z" duration="0.316592" total="5" passed="5" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1038" name="DamagedPrimaryRecoversBackupAndDoesNotOverwriteItOnNextSave" fullname="MagnetShift.Tests.ShiftProgressTests.DamagedPrimaryRecoversBackupAndDoesNotOverwriteItOnNextSave" methodname="DamagedPrimaryRecoversBackupAndDoesNotOverwriteItOnNextSave" classname="MagnetShift.Tests.ShiftProgressTests" runstate="Runnable" seed="1669565415" result="Passed" start-time="2026-11-21 15:42:07Z" end-time="2026-11-21 15:42:08Z" duration="0.195773" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1037" name="DiskRoundTripRestoresSettingsOrderChainPositionAndUndo" fullname="MagnetShift.Tests.ShiftProgressTests.DiskRoundTripRestoresSettingsOrderChainPositionAndUndo" methodname="DiskRoundTripRestoresSettingsOrderChainPositionAndUndo" classname="MagnetShift.Tests.ShiftProgressTests" runstate="Runnable" seed="2050714124" result="Passed" start-time="2026-11-21 15:42:08Z" end-time="2026-11-21 15:42:08Z" duration="0.045585" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1036" name="ValidationRejectsSkippedOrdersAndUnprovenOrDamagedRecords" fullname="MagnetShift.Tests.ShiftProgressTests.ValidationRejectsSkippedOrdersAndUnprovenOrDamagedRecords" methodname="ValidationRejectsSkippedOrdersAndUnprovenOrDamagedRecords" classname="MagnetShift.Tests.ShiftProgressTests" runstate="Runnable" seed="1296764560" result="Passed" start-time="2026-11-21 15:42:08Z" end-time="2026-11-21 15:42:08Z" duration="0.001760" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1039" name="ValidChecksumCannotUnlockAnOrderWithoutAWinningReplay" fullname="MagnetShift.Tests.ShiftProgressTests.ValidChecksumCannotUnlockAnOrderWithoutAWinningReplay" methodname="ValidChecksumCannotUnlockAnOrderWithoutAWinningReplay" classname="MagnetShift.Tests.ShiftProgressTests" runstate="Runnable" seed="1014951124" result="Passed" start-time="2026-11-21 15:42:08Z" end-time="2026-11-21 15:42:08Z" duration="0.067039" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1035" name="WinningThenUndoingKeepsBestRecordAndUnlocksTheNextOrder" fullname="MagnetShift.Tests.ShiftProgressTests.WinningThenUndoingKeepsBestRecordAndUnlocksTheNextOrder" methodname="WinningThenUndoingKeepsBestRecordAndUnlocksTheNextOrder" classname="MagnetShift.Tests.ShiftProgressTests" runstate="Runnable" seed="1390032629" result="Passed" start-time="2026-11-21 15:42:08Z" end-time="2026-11-21 15:42:08Z" duration="0.001777" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

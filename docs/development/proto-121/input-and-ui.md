@@ -1,5 +1,7 @@
 # 121 磁铁拾荒者：操作与界面合同
 
+夜班 1.1 的鼠标抓取、键盘、手柄与触屏映射及验证范围见[当前交付](2026-11-21-direct-input.md)。以下是 2026-10-10 旧版合同。
+
 版本：v0.2；日期：2026-10-10。按已落盘[Runtime](../../../prototypes/proto-121-magnet-scavenger/game/MagnetScavenger/Assets/MagnetScavenger/Presentation/MagnetRuntime.cs)核对绑定；接入/真实窗口结果见[开发记录](2026-10-10-slice-01.md)，当前不预称原生QA通过。
 
 ## 1. 从进入到结束

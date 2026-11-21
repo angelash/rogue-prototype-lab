@@ -89,7 +89,7 @@ namespace MagnetScavenger
             Label(40,33,470,62,"磁铁拾荒者",43,Paper,true);
             if (Button(1120,33,135,40,"工单簿   Esc")) Ledger();
             Fill(0,105,1280,3,Amber);
-            board.Draw(new Rect(24,127,795,462),game,font);
+            board.Draw(ShiftBoard.Bounds,game,font);
             DrawTicket();
             ActionBar();
         }
@@ -114,7 +114,7 @@ namespace MagnetScavenger
             if (progress.current == 0 && game.Chain.Count > 0)
             {
                 var tail = game.Chain[game.Chain.Count-1];
-                brief = tail.Target ? "重芯已经挂在链尾。按回车，把它卸进吊车的回收斗。" :
+                brief = tail.Target ? "抓住链尾的重芯，把它拖进吊车旁的回收斗。" :
                     "长杆已展开两格。把杆尖对准金标重芯，再吸一次。";
             }
             else if (progress.current == 0 && !game.Won && game.Sold.Count > 0)
@@ -186,18 +186,12 @@ namespace MagnetScavenger
             }
             else
             {
-                if (Button(24,625,118,52,"左移   A")) Act(ShiftAction.Left);
-                if (Button(150,625,118,52,"右移   D")) Act(ShiftAction.Right);
-                var tail = game.Preview(ShiftAction.Unload).Piece;
-                bool deliver = tail != null && game.Bin.All(p => !p.Target);
-                if (Button(282,625,215,52,"吸取    Space",!deliver)) Act(ShiftAction.Pulse);
-                string unload = tail == null ? "卸下链尾" : (tail.Target ? "交付" : "卸下") + tail.Name;
-                if (Button(506,625,201,52,unload+"   Enter",deliver)) Act(ShiftAction.Unload);
+                Label(25,612,710,50,"拖吊车沿轨换列   ·   点磁线上的零件吸取   ·   拖链尾入斗",20,Paper);
+                Label(25,664,710,32,"键盘   A/D 横移，空格吸取，回车卸货。每步一格电。",15,Quiet);
             }
             if (Button(740,625,146,52,"撤销   Z",false,game.History.Length>0)) Undo();
             if (Button(894,625,146,52,"重开   R")) page = Page.Reset;
             if (Button(1048,625,208,52,"提示一步   H",false,!game.Won && !game.Lost)) Hint();
-            Label(25,681,1228,28,"横移、吸取、卸货各耗一格电。撤销退回电量。",15,Quiet);
         }
 
         void DrawReset()

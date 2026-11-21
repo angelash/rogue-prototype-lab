@@ -12,6 +12,28 @@ namespace MagnetShift.Tests
         }
 
         [Test]
+        public void DragToColumnChecksEveryCrossedCellAndNeverSpendsPowerOnPreview()
+        {
+            var game = Game(0, 2, 5, 7, "r..H", "..#.");
+            game.Act(ShiftAction.Pulse);
+            Assert.IsTrue(game.CanSlideTo(1, out _));
+            Assert.IsFalse(game.CanSlideTo(3, out var blocked));
+            StringAssert.Contains("隔板", blocked);
+            Assert.IsFalse(game.CanSlideTo(-1, out _));
+            Assert.AreEqual("P",game.History);
+            Assert.AreEqual(0,game.CarX);
+        }
+
+        [Test]
+        public void DragCannotCarryADeadCranePastItsLastUnitOfPower()
+        {
+            var game = Game(0, 1, 4, 2, "...P");
+            Assert.IsTrue(game.CanSlideTo(2, out _));
+            Assert.IsFalse(game.CanSlideTo(3, out _));
+            Assert.AreEqual(2,game.Remaining);
+        }
+
+        [Test]
         public void FoldedRodExtendsTwoCellsAndReachesTheDeepOrder()
         {
             var game = Game(0, 2, 5, 3, "r", ".", ".", "H");
