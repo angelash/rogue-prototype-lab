@@ -49,6 +49,33 @@ namespace SnakeHatchery.Tests
             return target.GetType().GetMethod(name, InstanceMembers).Invoke(target, args);
         }
 
+        void MouseEdge(Vector2 screen, EventType type)
+        {
+            var e = new Event { type=type, button=0, mousePosition=new Vector2(screen.x,Screen.height-screen.y) };
+            Assert.IsTrue((bool)Call(runtime, "HandlePointerEvent", e, true),
+                "event="+e.type+" raw="+e.rawType+" button="+e.button+" target="+screen+" GUI="+e.mousePosition+
+                " size="+Screen.width+"x"+Screen.height+" view="+((Camera)Field(view,"camera")).pixelRect+
+                " flags="+Field(runtime,"help")+"/"+Field(runtime,"history")+"/"+Field(runtime,"quit"));
+        }
+
+        [Test]
+        public void RapidStrokeKeepsTailOriginWhenBothEdgesArriveInOneFrame()
+        {
+            var initial=session.State;
+            var tail=initial.Main.Segments[Rules.MinMainSegments];
+            Vector2 origin=(Vector3)Call(view,"CellScreenPoint",tail.X,tail.Y);
+            Vector2 neighbor=(Vector3)Call(view,"CellScreenPoint",tail.X,tail.Y+1);
+            MouseEdge(origin,EventType.MouseDown);
+            MouseEdge(neighbor,EventType.MouseUp);
+            Assert.AreEqual(true,Field(runtime,"splitPrompt"));
+            Assert.AreEqual(initial.Main.HeadX,session.State.Main.HeadX);
+            Assert.AreEqual(initial.Main.HeadY,session.State.Main.HeadY);
+            Assert.AreEqual(initial.ActionsRemaining,session.State.ActionsRemaining);
+            MouseEdge(origin,EventType.MouseDown);
+            Assert.AreEqual(1,session.State.Clones.Length);
+            Assert.AreEqual(initial.ActionsRemaining-1,session.State.ActionsRemaining);
+        }
+
         [Test]
         public void ScreenStrokeFromTailCanBeCancelledThenConfirmedAtItsOrigin()
         {

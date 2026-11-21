@@ -29,10 +29,8 @@ public sealed class SnakeRuntime:MonoBehaviour {
         if(quit){if(Input.GetKeyDown(KeyCode.Return)&&Save())Application.Quit();return;}
         if(splitPrompt || reclaimPrompt)
         {
-            if(Input.GetMouseButtonDown(1)) {CancelGesture();return;}
             bool enter=Input.GetKeyDown(KeyCode.Return);
             if(enter) {if(splitPrompt)ConfirmSplit();else ConfirmReclaim();return;}
-            if(Input.GetMouseButtonDown(0)) ConfirmAt(Input.mousePosition);
             return;
         }
         if(Input.GetKeyDown(KeyCode.Tab)){CancelGesture();help=!help;history=false;return;}if(Input.GetKeyDown(KeyCode.H)){CancelGesture();history=!history;help=false;return;}
@@ -40,13 +38,38 @@ public sealed class SnakeRuntime:MonoBehaviour {
         if(Input.GetKeyDown(KeyCode.F6)){Save();return;}if(Input.GetKeyDown(KeyCode.F9)){CancelGesture();Load();return;}if(Input.GetKeyDown(KeyCode.R)){CancelGesture();Reset(session.State.Preset);return;}
         if(Input.GetKeyDown(KeyCode.M))sounds.SetMusic(!sounds.MusicEnabled);
         if(session.State.Phase==Phase.Finished)return;
-        if(ReadTray(Input.mousePosition, Input.GetMouseButtonDown(0), Input.GetMouseButtonUp(0), Input.GetMouseButtonDown(1), Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift), Application.isFocused))return;
+        if(drawing) return;
+        ReadTray(Input.mousePosition,false,false,false,false,Application.isFocused);
         if(Input.GetKeyDown(KeyCode.Z))cut=Math.Max(Rules.MinMainSegments,cut-1);if(Input.GetKeyDown(KeyCode.X))cut=Math.Min(Math.Max(Rules.MinMainSegments,session.State.Main.Length-1),cut+1);
         if(Input.GetKeyDown(KeyCode.Alpha1))SelectClone(0);if(Input.GetKeyDown(KeyCode.Alpha2))SelectClone(1);
         if(Input.GetKeyDown(KeyCode.C)){PrepareSplit(CloneBehavior.PatrolCollect);return;}if(Input.GetKeyDown(KeyCode.V)){PrepareSplit(CloneBehavior.Shuttle);return;}
         if(Input.GetKeyDown(KeyCode.W)||Input.GetKeyDown(KeyCode.UpArrow))Execute(()=>session.Move(Direction.Up));else if(Input.GetKeyDown(KeyCode.D)||Input.GetKeyDown(KeyCode.RightArrow))Execute(()=>session.Move(Direction.Right));else if(Input.GetKeyDown(KeyCode.S)||Input.GetKeyDown(KeyCode.DownArrow))Execute(()=>session.Move(Direction.Down));else if(Input.GetKeyDown(KeyCode.A)||Input.GetKeyDown(KeyCode.LeftArrow))Execute(()=>session.Move(Direction.Left));
         if(Input.GetKeyDown(KeyCode.Space))Execute(()=>session.Wait());if(Input.GetKeyDown(KeyCode.E))Execute(()=>session.Collect());if(Input.GetKeyDown(KeyCode.Return))Execute(()=>session.Deliver());
         if(Input.GetKeyDown(KeyCode.Q)){reclaimPrompt=true;return;}if(Input.GetKeyDown(KeyCode.G))PickModule();if(Input.GetKeyDown(KeyCode.B))DropModule();
+    }
+    bool HandlePointerEvent(Event e, bool focused)
+    {
+        if(!focused || help || history || quit || e.type==EventType.Used) return false;
+        EventType raw=e.rawType;
+        if(raw==EventType.MouseLeaveWindow)
+        {
+            if(drawing) CancelGesture();
+            return false;
+        }
+        bool first = raw==EventType.MouseDown;
+        bool release = raw==EventType.MouseUp;
+        bool drag = raw==EventType.MouseDrag;
+        if(!(first || release || drag) || (e.button!=0 && !(first && e.button==1))) return false;
+        if(session.State.Phase==Phase.Finished) return false;
+        Vector2 point = new Vector2(e.mousePosition.x, Screen.height-e.mousePosition.y);
+        if(splitPrompt || reclaimPrompt)
+        {
+            if(first && e.button==1) CancelGesture();
+            else if(first && e.button==0) ConfirmAt(point);
+            return true;
+        }
+        // Route points and click targets are sampled from ordered GUI events, never a later frame position.
+        return ReadTray(point,first && e.button==0,release,first && e.button==1,e.shift,true);
     }
     void ConfirmAt(Vector2 point)
     {
@@ -139,14 +162,18 @@ public sealed class SnakeRuntime:MonoBehaviour {
     bool Save(bool show=true){bool ok=saves.Save(session.ExportSnapshot(),s=>Session.ValidateSnapshot(s,out _),out var message);if(show||!ok)notice=message;Debug.Log("SAVE_CHECKPOINT project=027 ok="+ok+" actions="+session.State.ActionsRemaining);return ok;}
     void Load(){if(!Claim())return;if(saves.TryLoad(s=>Session.ValidateSnapshot(s,out _),out var snapshot,out var message)&&Session.TryRestore(snapshot,out var restored,out _)){session=restored;cut=Rules.MinMainSegments;cloneId=0;}notice=message;Debug.Log("LOAD_CHECKPOINT project=027 actions="+session.State.ActionsRemaining+" message="+message);}
     void Reset(PresetKind preset){if(!Claim())return;session=Session.CreatePrototype(preset);cut=Rules.MinMainSegments;cloneId=0;notice="同图新一轮。第一次合法动作前可F9返回旧安全点；之后自动保存更新。";}
-    void OnGUI(){if(session==null)return;Ui.Begin();var s=session.State;bool modal=help||history||quit||splitPrompt||reclaimPrompt;GUI.enabled=!modal;
+    void OnGUI(){if(session==null)return;
+        if(HandlePointerEvent(Event.current,Application.isFocused)) Event.current.Use();
+        Ui.Begin();var s=session.State;bool modal=help||history||quit||splitPrompt||reclaimPrompt;GUI.enabled=!modal;
         Ui.Box(new Rect(0,0,1280,84),Ui.Ink);GUI.Label(new Rect(24,12,635,42),"贪吃蛇孵化场 / 玻璃棚的接力",Ui.Title);GUI.Label(new Rect(672,20,590,36),"行动 "+s.ActionsRemaining+" · 交付 "+s.Delivered+" / "+s.DeliveryGoal,Ui.Title);
         Ui.Card(new Rect(16,98,256,174),"主蛇 · "+s.Main.Length+"节");Ui.Text(new Rect(24,132,240,127),"货物 "+s.Main.Cargo+" / "+s.Main.Capacity+"\n每次采集 "+s.Main.CollectionRate+" · 分身 "+s.Clones.Length+" / "+Rules.MaxClones+"\n身体："+string.Join(" ",s.Main.Segments.Select(v=>Kind(v.Kind)+v.ModuleId))+"\n库存："+(s.InventoryModuleIds.Length==0?"空":string.Join(",",s.InventoryModuleIds)));
         Ui.Card(new Rect(16,287,256,100),"断尾 · 保留前 "+cut+"节");Ui.Caption(new Rect(24,319,240,58),"Z/X选切点，C/V查看路线与能力损失\n确认才花行动；新分身下步出发");
         Ui.Card(new Rect(16,402,256,142),"孵化盘");
         Ui.Text(new Rect(24,438,240,96),aimText+"\n按住尾节沿格划线，松手预览；Shift 拖画往返路线。");
         var selected=s.Clones.FirstOrDefault(v=>v.Id==cloneId);
+        Ui.Box(new Rect(16,554,256,144),Ui.Cream);
         Ui.Caption(new Rect(24,570,240,108),selected==null?"点蛇头采货、交货或等待。右键点地面模块收入库存。\nTab 操作与开局":"分身 "+selected.Id+" · "+Behavior(selected.Behavior)+"\n货物 "+selected.Cargo+" / "+selected.Capacity+"\n"+selected.WaitingReason);
+        Ui.Box(new Rect(288,90,692,40),Ui.Cream);
         var directions=new[]{Direction.Up,Direction.Right,Direction.Down,Direction.Left};for(int i=0;i<directions.Length;i++){var p=session.PreviewMove(directions[i]);Ui.Caption(new Rect(300+i*168,95,165,33),Rules.DirectionName(directions[i])+"："+(s.Phase==Phase.Finished?"本轮结束":p.Legal?(p.WillGrow?"成长 / 尾留":"可走"):"碰撞会失败"));}
         Ui.Box(new Rect(288,639,976,65),Ui.Cream);Ui.Text(new Rect(300,643,950,31),notice);Ui.Caption(new Rect(300,675,950,25),"F6保存 · F9恢复 · R重试 · H事件 · Tab规则 · M音乐 · F5截图 · Esc退出");
         if(s.Phase==Phase.Finished){Ui.Card(new Rect(465,300,650,175),s.Outcome==RoundOutcome.Completed?"接力交付完成":"本轮结束 · H看原因");Ui.Text(new Rect(483,345,615,87),"交付 "+s.Delivered+" / "+s.DeliveryGoal+"，余行动 "+s.ActionsRemaining+"。\n地面、库存与每条蛇的实际模块均保留在安全点。R重试不同路线。");}

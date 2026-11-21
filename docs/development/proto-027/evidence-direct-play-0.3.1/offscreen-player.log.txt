@@ -1,0 +1,5 @@
+Forcing GfxDevice: Direct3D 11
+GfxDevice: creating device client; threaded=0; jobified=0
+    Renderer: NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+PLAYER_READY project=027 rules=0.2.0 font=True
+SCENE_RENDER cameraOnly=true inputQA=false

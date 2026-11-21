@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="35" result="Passed" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-21 16:07:20Z" end-time="2026-11-21 16:07:24Z" duration="3.1988469">
+  <test-suite type="TestSuite" id="1000" name="Snake Hatchery Prototype" fullname="Snake Hatchery Prototype" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-11-21 16:07:20Z" end-time="2026-11-21 16:07:24Z" duration="3.198847" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1041" name="SnakeHatchery.Tests.EditMode.dll" fullname="F:/workspace/rogue-prototype-lab/prototypes/proto-027-snake-hatchery/game/SnakeHatchery/Library/ScriptAssemblies/SnakeHatchery.Tests.EditMode.dll" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:24Z" duration="1.792833" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="90492" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+      <test-suite type="TestSuite" id="1042" name="SnakeHatchery" fullname="SnakeHatchery" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:24Z" duration="1.789798" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+        <test-suite type="TestSuite" id="1043" name="Tests" fullname="SnakeHatchery.Tests" runstate="Runnable" testcasecount="35" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:24Z" duration="1.783560" total="35" passed="35" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+          <test-suite type="TestFixture" id="1001" name="DirectInteractionTests" fullname="SnakeHatchery.Tests.DirectInteractionTests" classname="SnakeHatchery.Tests.DirectInteractionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:22Z" duration="0.588001" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+            <test-case id="1002" name="RapidStrokeKeepsTailOriginWhenBothEdgesArriveInOneFrame" fullname="SnakeHatchery.Tests.DirectInteractionTests.RapidStrokeKeepsTailOriginWhenBothEdgesArriveInOneFrame" methodname="RapidStrokeKeepsTailOriginWhenBothEdgesArriveInOneFrame" classname="SnakeHatchery.Tests.DirectInteractionTests" runstate="Runnable" seed="156908436" result="Passed" start-time="2026-11-21 16:07:15Z" end-time="2026-11-21 16:07:16Z" duration="0.618767" asserts="0">
+              <properties />
+              <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=027 ok=True actions=79
+GAME_COMMAND project=027 ok=True actions=79 length=2 clones=1 cargo=0 delivered=0 reason=从主蛇移走实际尾段；主蛇能力立即重算；新分身下一行动才行动
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+            </test-case>
+            <test-case id="1003" name="ScreenStrokeFromTailCanBeCancelledThenConfirmedAtItsOrigin" fullname="SnakeHatchery.Tests.DirectInteractionTests.ScreenStrokeFromTailCanBeCancelledThenConfirmedAtItsOrigin" methodname="ScreenStrokeFromTailCanBeCancelledThenConfirmedAtItsOrigin" classname="SnakeHatchery.Tests.DirectInteractionTests" runstate="Runnable" seed="1322497263" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:22Z" duration="0.511782" asserts="0">
+              <properties />
+              <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=027 ok=True actions=79
+GAME_COMMAND project=027 ok=True actions=79 length=2 clones=1 cargo=0 delivered=0 reason=从主蛇移走实际尾段；主蛇能力立即重算；新分身下一行动才行动
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1004" name="PersistenceTests" fullname="SnakeHatchery.Tests.PersistenceTests" classname="SnakeHatchery.Tests.PersistenceTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:23Z" duration="0.463681" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1006" name="InterruptedSaveLeavesOldCompleteSnake" fullname="SnakeHatchery.Tests.PersistenceTests.InterruptedSaveLeavesOldCompleteSnake" methodname="InterruptedSaveLeavesOldCompleteSnake" classname="SnakeHatchery.Tests.PersistenceTests" runstate="Runnable" seed="297102350" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:22Z" duration="0.094646" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1007" name="InvalidNewDeliveryNeverReplacesLegalWorld" fullname="SnakeHatchery.Tests.PersistenceTests.InvalidNewDeliveryNeverReplacesLegalWorld" methodname="InvalidNewDeliveryNeverReplacesLegalWorld" classname="SnakeHatchery.Tests.PersistenceTests" runstate="Runnable" seed="1683480097" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:22Z" duration="0.044998" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1008" name="RecoveryThenSavePreservesOnlyValidOldSnake" fullname="SnakeHatchery.Tests.PersistenceTests.RecoveryThenSavePreservesOnlyValidOldSnake" methodname="RecoveryThenSavePreservesOnlyValidOldSnake" classname="SnakeHatchery.Tests.PersistenceTests" runstate="Runnable" seed="139631934" result="Passed" start-time="2026-11-21 16:07:22Z" end-time="2026-11-21 16:07:23Z" duration="0.264956" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1005" name="RestoredSnakeAndBudgetMatchCommittedAction" fullname="SnakeHatchery.Tests.PersistenceTests.RestoredSnakeAndBudgetMatchCommittedAction" methodname="RestoredSnakeAndBudgetMatchCommittedAction" classname="SnakeHatchery.Tests.PersistenceTests" runstate="Runnable" seed="1984763680" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.052611" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1009" name="SessionTests" fullname="SnakeHatchery.Tests.SessionTests" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" testcasecount="29" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:24Z" duration="0.710621" total="29" passed="29" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1015" name="A01GrowthAppendsActualModuleAtOldTailAndCapacityChangesOnlyOnIngestion" fullname="SnakeHatchery.Tests.SessionTests.A01GrowthAppendsActualModuleAtOldTailAndCapacityChangesOnlyOnIngestion" methodname="A01GrowthAppendsActualModuleAtOldTailAndCapacityChangesOnlyOnIngestion" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1559565221" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.067147" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1017" name="A02SplitTransfersOnlyExistingTailAndNewCloneDoesNotMoveThatAction" fullname="SnakeHatchery.Tests.SessionTests.A02SplitTransfersOnlyExistingTailAndNewCloneDoesNotMoveThatAction" methodname="A02SplitTransfersOnlyExistingTailAndNewCloneDoesNotMoveThatAction" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="134005202" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.036396" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1019" name="A03ThirdCloneIsRejectedWithoutAdvancingAnyEntity" fullname="SnakeHatchery.Tests.SessionTests.A03ThirdCloneIsRejectedWithoutAdvancingAnyEntity" methodname="A03ThirdCloneIsRejectedWithoutAdvancingAnyEntity" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="920534589" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.022557" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1023" name="A04PatrolReclaimDropsActualModuleWhenInventoryFullAndDoesNotReattach" fullname="SnakeHatchery.Tests.SessionTests.A04PatrolReclaimDropsActualModuleWhenInventoryFullAndDoesNotReattach" methodname="A04PatrolReclaimDropsActualModuleWhenInventoryFullAndDoesNotReattach" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="508878826" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.057566" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1031" name="BudgetAndCollisionFailExplicitlyAndRetryUsesFreshSamePreset" fullname="SnakeHatchery.Tests.SessionTests.BudgetAndCollisionFailExplicitlyAndRetryUsesFreshSamePreset" methodname="BudgetAndCollisionFailExplicitlyAndRetryUsesFreshSamePreset" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="2138340616" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.013710" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1030" name="FinalEffectiveDeliveryWinsBeforeBudgetExpiry" fullname="SnakeHatchery.Tests.SessionTests.FinalEffectiveDeliveryWinsBeforeBudgetExpiry" methodname="FinalEffectiveDeliveryWinsBeforeBudgetExpiry" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="311234901" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.043751" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1010" name="FloorStrokeCrossesTileSeamsAndStopsOutsideTheBoard" fullname="SnakeHatchery.Tests.SessionTests.FloorStrokeCrossesTileSeamsAndStopsOutsideTheBoard" methodname="FloorStrokeCrossesTileSeamsAndStopsOutsideTheBoard" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1531028068" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.004717" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1040" name="ForgedOrPartialSnapshotsAreRejected" fullname="SnakeHatchery.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejected" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.105098" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1034" name="ForgedOrPartialSnapshotsAreRejected(&quot;budget&quot;)" fullname="SnakeHatchery.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejected(&quot;budget&quot;)" methodname="ForgedOrPartialSnapshotsAreRejected" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1585989184" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.044145" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1035" name="ForgedOrPartialSnapshotsAreRejected(&quot;cargo&quot;)" fullname="SnakeHatchery.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejected(&quot;cargo&quot;)" methodname="ForgedOrPartialSnapshotsAreRejected" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="279060174" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.002079" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1036" name="ForgedOrPartialSnapshotsAreRejected(&quot;ownership&quot;)" fullname="SnakeHatchery.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejected(&quot;ownership&quot;)" methodname="ForgedOrPartialSnapshotsAreRejected" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1753734018" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.001158" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1037" name="ForgedOrPartialSnapshotsAreRejected(&quot;version&quot;)" fullname="SnakeHatchery.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejected(&quot;version&quot;)" methodname="ForgedOrPartialSnapshotsAreRejected" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="444100060" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.001143" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1038" name="ForgedOrPartialSnapshotsAreRejected(&quot;phase&quot;)" fullname="SnakeHatchery.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejected(&quot;phase&quot;)" methodname="ForgedOrPartialSnapshotsAreRejected" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="206828909" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.018067" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1039" name="ForgedOrPartialSnapshotsAreRejected(&quot;route&quot;)" fullname="SnakeHatchery.Tests.SessionTests.ForgedOrPartialSnapshotsAreRejected(&quot;route&quot;)" methodname="ForgedOrPartialSnapshotsAreRejected" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1984741951" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.030096" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1029" name="FullCargoLeavesUncollectedGroundAndRefusedCollectCostsNothing" fullname="SnakeHatchery.Tests.SessionTests.FullCargoLeavesUncollectedGroundAndRefusedCollectCostsNothing" methodname="FullCargoLeavesUncollectedGroundAndRefusedCollectCostsNothing" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="85343830" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.011602" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1033" name="FullRestoreReplaysProductionCommandsButGivesNoNewEventsOrRewards" fullname="SnakeHatchery.Tests.SessionTests.FullRestoreReplaysProductionCommandsButGivesNoNewEventsOrRewards" methodname="FullRestoreReplaysProductionCommandsButGivesNoNewEventsOrRewards" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1477147611" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.036580" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1028" name="InvalidMenusAndEmptyCapacityActionsDoNotAdvanceClonesOrBudget" fullname="SnakeHatchery.Tests.SessionTests.InvalidMenusAndEmptyCapacityActionsDoNotAdvanceClonesOrBudget" methodname="InvalidMenusAndEmptyCapacityActionsDoNotAdvanceClonesOrBudget" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="615610008" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.009523" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1020" name="MainOccupancyAndStableCloneOccupancyCauseVisibleWaitWithoutDamage" fullname="SnakeHatchery.Tests.SessionTests.MainOccupancyAndStableCloneOccupancyCauseVisibleWaitWithoutDamage" methodname="MainOccupancyAndStableCloneOccupancyCauseVisibleWaitWithoutDamage" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="242453166" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.011981" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1021" name="OlderCloneBlockedByNewCloneWaitsAndUsesStableIds" fullname="SnakeHatchery.Tests.SessionTests.OlderCloneBlockedByNewCloneWaitsAndUsesStableIds" methodname="OlderCloneBlockedByNewCloneWaitsAndUsesStableIds" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="866176664" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.022714" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1016" name="OrdinaryMoveMayEnterOldTailButGrowthMoveCannot" fullname="SnakeHatchery.Tests.SessionTests.OrdinaryMoveMayEnterOldTailButGrowthMoveCannot" methodname="OrdinaryMoveMayEnterOldTailButGrowthMoveCannot" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1375827101" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.014198" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1027" name="PickupAndDropDoNotGivePassiveCapacityOrCopyModules" fullname="SnakeHatchery.Tests.SessionTests.PickupAndDropDoNotGivePassiveCapacityOrCopyModules" methodname="PickupAndDropDoNotGivePassiveCapacityOrCopyModules" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1247723868" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.012713" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1022" name="PublicWallInPatrolRouteWaitsInsteadOfHarmingMain" fullname="SnakeHatchery.Tests.SessionTests.PublicWallInPatrolRouteWaitsInsteadOfHarmingMain" methodname="PublicWallInPatrolRouteWaitsInsteadOfHarmingMain" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="603640786" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.025637" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1025" name="ReclaimWithEmptyInventoryKeepsActualModuleWithoutRestoringBodyCapacity" fullname="SnakeHatchery.Tests.SessionTests.ReclaimWithEmptyInventoryKeepsActualModuleWithoutRestoringBodyCapacity" methodname="ReclaimWithEmptyInventoryKeepsActualModuleWithoutRestoringBodyCapacity" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1395200657" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.011516" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1024" name="ReclaimWithFullMainCargoLeavesOverflowVisibleAndUnique" fullname="SnakeHatchery.Tests.SessionTests.ReclaimWithFullMainCargoLeavesOverflowVisibleAndUnique" methodname="ReclaimWithFullMainCargoLeavesOverflowVisibleAndUnique" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1486771839" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.025909" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1013" name="SameInputNoCloneGoldenCompletesWithIndependent52ActionBudget" fullname="SnakeHatchery.Tests.SessionTests.SameInputNoCloneGoldenCompletesWithIndependent52ActionBudget" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.098131" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1011" name="SameInputNoCloneGoldenCompletesWithIndependent52ActionBudget(Short)" fullname="SnakeHatchery.Tests.SessionTests.SameInputNoCloneGoldenCompletesWithIndependent52ActionBudget(Short)" methodname="SameInputNoCloneGoldenCompletesWithIndependent52ActionBudget" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1042787338" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.032998" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1012" name="SameInputNoCloneGoldenCompletesWithIndependent52ActionBudget(Long)" fullname="SnakeHatchery.Tests.SessionTests.SameInputNoCloneGoldenCompletesWithIndependent52ActionBudget(Long)" methodname="SameInputNoCloneGoldenCompletesWithIndependent52ActionBudget" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="2054656330" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.058277" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1026" name="ShuttleAutomaticallyDeliversOnlyActualCargoAtDock" fullname="SnakeHatchery.Tests.SessionTests.ShuttleAutomaticallyDeliversOnlyActualCargoAtDock" methodname="ShuttleAutomaticallyDeliversOnlyActualCargoAtDock" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1376550422" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.026661" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1032" name="TwoSegmentMainStillCannotReverseThroughItsNeck" fullname="SnakeHatchery.Tests.SessionTests.TwoSegmentMainStillCannotReverseThroughItsNeck" methodname="TwoSegmentMainStillCannotReverseThroughItsNeck" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="1351946950" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:23Z" duration="0.006017" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1014" name="WarehouseCapacitySupportsIndependentlyDerived28ActionRoute" fullname="SnakeHatchery.Tests.SessionTests.WarehouseCapacitySupportsIndependentlyDerived28ActionRoute" methodname="WarehouseCapacitySupportsIndependentlyDerived28ActionRoute" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="535392863" result="Passed" start-time="2026-11-21 16:07:23Z" end-time="2026-11-21 16:07:24Z" duration="0.020446" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1018" name="WarehouseSplitLosesCapacityAndTransfersOverflowToActualClone" fullname="SnakeHatchery.Tests.SessionTests.WarehouseSplitLosesCapacityAndTransfersOverflowToActualClone" methodname="WarehouseSplitLosesCapacityAndTransfersOverflowToActualClone" classname="SnakeHatchery.Tests.SessionTests" runstate="Runnable" seed="720369337" result="Passed" start-time="2026-11-21 16:07:24Z" end-time="2026-11-21 16:07:24Z" duration="0.012134" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

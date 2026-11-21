@@ -1,12 +1,12 @@
 # 贪吃蛇孵化场：Unity首次可玩候选
 
-## 当前版本 · 孵化盘走位与划线 0.3.0
+## 当前版本 · 孵化盘走位与划线 0.3.1
 
 点蛇头正交相邻的地格即可移动；鼠标遇到危险格先给出原因。到货物格点蛇头采货，到交货点点蛇头卸货，空地上点蛇头等待。按住可切的尾节，沿相邻格画巡线路线，松手后检查尾段损益。再点路线起点或回车才真正分离。Shift 拖画经过采货、交付点并回到起点的往返路线。右键点分身查看回收，再点分身确认；右键点地面模块尝试收入库存。
 
-[操作、设备方案和验证记录](../../../../docs/development/proto-027/2026-11-21-direct-play.md)。
+[0.3.1 快速拖动与验证](../../../../docs/development/proto-027/2026-11-22-quick-drag.md) · [完整操作与设备方案](../../../../docs/development/proto-027/2026-11-21-direct-play.md)。
 
-在本工程目录运行以下 PowerShell 命令可重建 Windows 正式包。产出位于 `Builds/DirectPlay-0.3-Win64/`。
+在本工程目录运行以下 PowerShell 命令可重建 Windows 正式包。产出位于 `Builds/DirectPlay-0.3.1-Win64/`。
 
 ```powershell
 & "D:\Program files\2022.3.62f3c1\Editor\Unity.exe" -batchmode -quit -projectPath $PWD.Path -executeMethod PrototypeBuild.Editor.ProjectBuilder.BuildWindows -logFile build-directplay.log

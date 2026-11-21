@@ -1,0 +1,2 @@
+PLAYER_READY project=027 rules=0.2.0 font=True
+GAME_COMMAND project=027 ok=True actions=79 length=2 clones=1 cargo=0 delivered=0 reason=从主蛇移走实际尾段；主蛇能力立即重算；新分身下一行动才行动
