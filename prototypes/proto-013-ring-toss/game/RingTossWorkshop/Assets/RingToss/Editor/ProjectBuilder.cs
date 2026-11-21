@@ -26,7 +26,8 @@ namespace RingToss.Editor
             EditorSettings.serializationMode = SerializationMode.ForceText;
             PlayerSettings.companyName = "Rogue Prototype Lab";
             PlayerSettings.productName = "Ring Toss Workshop Prototype";
-            PlayerSettings.bundleVersion = "0.1.0-prototype";
+            PlayerSettings.bundleVersion = "0.7.0";
+            PlayerSettings.resizableWindow = true;
             PlayerSettings.defaultScreenWidth = 1280;
             PlayerSettings.defaultScreenHeight = 720;
             PlayerSettings.fullScreenMode = FullScreenMode.Windowed;
@@ -40,14 +41,14 @@ namespace RingToss.Editor
         public static void BuildWindows()
         {
             Prepare();
-            var output = Path.GetFullPath(Path.Combine(UnityEngine.Application.dataPath, "..", "Builds", "Windows64"));
+            var output = Path.GetFullPath(Path.Combine(UnityEngine.Application.dataPath, "..", "Builds", "Riverside-0.7-Win64"));
             Directory.CreateDirectory(output);
             var report = BuildPipeline.BuildPlayer(new BuildPlayerOptions
             {
                 scenes = EditorBuildSettings.scenes.Where(x => x.enabled).Select(x => x.path).ToArray(),
                 locationPathName = Path.Combine(output, "RingTossWorkshop.exe"),
                 target = BuildTarget.StandaloneWindows64,
-                options = BuildOptions.StrictMode | BuildOptions.Development
+                options = BuildOptions.StrictMode
             });
             var summary = new BuildSummaryRecord
             {

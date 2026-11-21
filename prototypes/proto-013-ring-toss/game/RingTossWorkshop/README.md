@@ -1,26 +1,22 @@
-# 套圈改造摊 Unity P0 工程
+# 桥头套圈摊 · Windows 操作与构建
 
-文档版本：v0.6，2026-10-09；工程产品版本沿现有配置 `0.1.0-prototype`。用户已授权 013 的 Unity 实现、素材接入、测试和 Windows 构建，并已明确真实三维斜视地摊方向。本工程使用现有 Unity **2022.3.62f3c1**，编辑器路径为 `D:\Program files\2022.3.62f3c1\Editor\Unity.exe`，构建目标为 Windows x64 Mono。
+013《套圈改造摊》0.7.0，Windows x64 单机。将 `RingToss-Riverside-0.7-Win64.zip` 解压到一个文件夹，双击里面的 `RingTossWorkshop.exe`。Player 默认开 1280×720 窗口，进入后摊位已经摆好。构建清单、测试和试玩记录见 [本版开发记录](../../../../docs/development/proto-013/2026-11-21-riverside.md)。
 
-本轮事实、测试报告和后续接续点统一见 [2026-10-09 P0 开发记录](../../../../docs/development/proto-013/2026-10-09-p0.md)。48/48 EditMode 通过（旧二维30项＋新增三维18项），Windows x64 Mono 已构建；构建精确大小、版本和后续结果只在该记录维护。旧二维窗口 QA 保留为历史；当前桌面观察到锁屏，三维正常键鼠 QA 尚未通过，自动镜头图不代替真实输入/画面/声音验收。
+## 试投第一圈
 
-## 当前方向与迭代范围
+1. 摊布上有六件奖品。将鼠标指向奖品上方的金色圈口，按住左键往下拉。绿色影圈会顺着出手方向移动，预告普通空场投掷在圈口高度的落点。
+2. 等影圈移到奖品上再松手。拉得越远，出手越快。滚轮改变抛角；拉圈时按右键或 Esc 可取消。整摊八只圈，目标回款 105 元。
+3. 套中后，抓住奖品，拖进左边写着“收购”的篮子，按价签兑现。轻点奖品，或拖起后放回原位，会把它改成风扇或反弹板。该摊首次用这些机关借力套中，返一只圈。
+4. 将指针放在机关上，滚轮转向，右键开关。拖到空位可移动，拖到另一台机关可交换，拖到收购篮可拆卸回收半价。本摊有两次调整机会。要朝机关所在方向投圈，按住左 Shift 再拿圈。
+5. 点收购篮或右上角“账本”可暂停、看手记、调速、回看前一投或请求结账。符合补救条件时可花 18 元买两圈。结算页可重新摆摊或退出。
 
-- 无风单摊、普通圈、六槽；目标回款 105，基础八圈、两次调整。
-- 真实三维场景与固定后上方斜视透视镜头；玩家近处持圈向前抛，六奖品在地面两排三列排列，无自由漫游。
-- 左右方位、仰角和力度独立控制；固定步三维轨迹、奖品接受体、风扇/反弹板接触与视图共用锚点，没有隐藏二维中奖平面。
-- 套中奖品后的兑现或留场，留场后成为原槽机关；移动/交换、转向、开关与拆卸经同一规则层处理。
-- 一次补救购买、阶段结算、上一投回放、暂停、0.5 倍速度和截图入口。
-- 首组采用暖灯、条纹棚、帆布摊地、暖色低模旧物与轻覆盖 UI；主场景真实三维，二维人物头像可留给后续对白。
-- 中文字体与七个原创程序音效：`launch`、`hit`、`bounce`、`cash`、`retain`、`miss`、`ui_confirm`，音频副本位于 `Assets/RingToss/Resources/Audio/`。首组真实三维模型已由 Blender 生成并接入 `Resources/Models`；源/FBX/采用项见 [原创素材登记](../../../../sources/art/proto-013-ring-toss/3d-p0/README.md)，实际画面/轴向和质量结果见开发记录。
+键盘可独立投掷。按 **1–6** 朝某一槽瞄准，用方向键微调落点，按住空格蓄力，松开出手。**C** 兑现，**R** 改造。选定机关后 **T** 正向转一档、**Shift+T** 反向、**G** 开关、**X** 回收、**左 Shift+1–6** 移到另一槽。**V** 回看上一投，**B** 补圈，**Enter** 请求并确认结账，**Esc/P** 暂停或退出当前操作，**F1** 打开手记。
 
-以上是首组单摊迭代范围，不预填已经全部完成或验收成功。方向详见 [三维场景合同](../../../../docs/development/proto-013/3d-scene-direction.md)，用户决定的是三维斜视前抛；具体相机参数、造型和几何实现仍为助手建议。旧固定正交 2.5D 路线已替换。本轮不含完整正式皮肤映射/人物与三章资产、完整关卡/剧情、存档恢复、跨摊或局外成长、其他圈与机关、手柄完整支持、Steam SDK 或上架材料，完整计划见 [设计入口](../../../../docs/design/first-batch/proto-013-ring-toss/full-game/README.md)。
+移动平台代码中，同一指按住往下拉，在抬指前横滑每达屏宽的 6% 调整 5° 抛角，范围 20°–75°。第二指或系统取消会撤销当前动作。点中奖品可改造，拖入篮子可兑现。轻点机关向前转一档，反弹板转到末档后回到起点；原地按住至少 0.55 秒再抬指可切换开关，拖放可移位或回收。移动端尚未出包或在设备实测。手柄目前为设备方案。此次交付和验证针对 Windows 键鼠。[本次设备记录](../../../../docs/development/proto-013/2026-11-21-riverside.md)
 
-world-of-claudecraft 的 14 项音频未确认可商用，未复制进本工程，见 [复用登记](../../../../sources/references/woc-audio-reuse-register.md)。live-avatar 仅作为 TTS 架构参考，未把接口存在或本机能力推定为配音生产已通过，见 [能力登记](../../../../sources/references/live-avatar-audio-capability-register.md)。
+## 从源码运行
 
-## 准备、测试与构建
-
-在仓库根目录 `F:\workspace\rogue-prototype-lab` 运行以下已有脚本。脚本核对编辑器版本，分别为每次调用创建 `.local/unity/<时间>-<模式>/unity.log`；这些命令是复现入口，实际运行结果以开发记录为准。
+使用已核实的 Unity **2022.3.62f3c1**，本机编辑器为 `D:\Program files\2022.3.62f3c1\Editor\Unity.exe`。在仓库根目录分别运行所需模式。每次执行会在 `.local/unity/` 下写入独立日志。
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run-unity-prototype.ps1 -Mode Prepare
@@ -28,27 +24,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run-unity-prototyp
 powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run-unity-prototype.ps1 -Mode Build
 ```
 
-`Prepare` 调用 `RingToss.Editor.ProjectBuilder.Prepare`，仅在缺失时建立 `Assets/RingToss/Scenes/Bootstrap.unity`，设置构建场景、窗口尺寸和 Mono。`Test` 运行 Unity EditMode 测试，检查退出码与生成的 `tests.xml`；未生成报告、没有测试或报告非通过状态均会失败。`Build` 调用 `BuildWindows`，先执行 Prepare，再产生开发构建，检查 BuildReport 并写入 `Builds/Windows64/build-summary.json`。
+- **Prepare** 设置产品版本、工程入口场景 `Assets/RingToss/Scenes/Bootstrap.unity`、可调整尺寸的窗口及 Windows Mono 后端。也可在指定编辑器中打开工程，执行 `Ring Toss > Prepare Prototype` 后打开 Bootstrap 并进入 Play。
+- **Test** 以 EditMode 运行规则测试，验证退出码、测试总数和 `tests.xml` 结果。
+- **Build** 在启用图形的 batchmode 下制作非开发构建。产物位于工程的 `Builds/Riverside-0.7-Win64/`，入口为 `RingTossWorkshop.exe`，同目录有 `build-summary.json`。
 
-构建成功后，Player 入口是 `Builds/Windows64/RingTossWorkshop.exe`，默认窗口为 1280×720。工程也可用指定编辑器打开，执行菜单 `Ring Toss > Prepare Prototype` 后打开 Bootstrap 场景进入 Play。不要同时让多个 Unity 进程写入同一工程。
+Windows 包内 **F5** 保存当前画面到 `Application.persistentDataPath/Screenshots/`。启动时可用 `-ringEvidence <绝对目录>` 指定截图目标。诊断参数 `-ringCaptureOnce` 仅渲染场景相机到 PNG 后退出，画面不含 IMGUI；正常操作、窗口截图和声音需要分别验证。
 
-源码按职责放在 `Assets/RingToss/Core/`、`Application/`、`Presentation/`、`Editor/` 与 `Tests/EditMode/`。P0 的三维视图读取 Core 位置和几何锚点，经济状态由 Application 驱动；Unity 的画面帧率、装饰模型和界面动画不替代判定。
+## 工程与素材
 
-## 操作
+纯 C# `Core/Flight3D` 按 1/120 秒固定步计算飞行、圈口、机关和接触事件。Application 持有本摊圈数、账目与奖品状态。鼠标拖动、影圈、模型和回放只呈现或提交这些规则允许的操作。[三维规则](Assets/RingToss/Core/README-3D.md) · [单摊事务](Assets/RingToss/Application/README.md)
 
-以下映射来自本轮现有输入源码；实际 Player 的完整输入验收仍见开发记录。
+风车、猫、壶、闹钟和收购篮为本版原创 Blender 模型，台扇与收音机沿用早期原创源文件。七个原创短音和 Noto 中文字体随包。工程仍以桥头单摊为范围，完整十二摊、跨摊存档及 Steam 接入归后续阶段。[新模型、预览及哈希](../../../../sources/art/proto-013-ring-toss/market-20261121/README.md) · [旧模型](../../../../sources/art/proto-013-ring-toss/3d-p0/README.md) · [音频来源](../../../../sources/references/woc-audio-reuse-register.md) · [字体许可](Assets/StreamingAssets/ThirdPartyNotices/)
 
-侧栏默认折叠，Tab或“选槽 / 改造”按钮展开；选择物件可打开工具，中奖时显示处分。侧栏中的补圈、结束与回放等动作可展开后操作。
-
-1. 点击开摊按钮或按 Enter 开摊。鼠标滑条分别设置左右方位、仰角和力度；←/→调整左右方位，↑/↓调整仰角，Q/E减小/增加力度。点击抛圈按钮或按 Space 向前投掷。
-2. 套中后点击“兑现”或按 C，或点击“留场”或按 R；先完成处分再投下一圈。
-3. 点击场中物件/槽位或按 1–6 选槽。选中留场机关后，Shift+1–6 移到空槽或与目标槽的另一件机关交换；T 或转向按钮打开朝向预选框，X 拆卸。机关开关使用按钮，E 现在是力度增加键。
-4. 朝向预选框内，风扇可选 -30°、0°、30°、150°、180°、210°；反弹板用滑条选择 15°–165°，每 5° 一档。点击“确认转向”才提交一次转向，点击“取消”不提交；预选本身不消耗调整，框内没有 Enter/Esc 确认或取消快捷键。
-5. “补2圈 / 18”按钮购买本摊一次补救圈；“结束本摊”按钮或开摊后的 Enter 请求结算，由阶段与回款规则决定是否允许。
-6. “上一投回放”复现已完成投掷，不发奖、不扣圈或耐久；P/暂停按钮切换暂停，“速度 1×/0.5×”按钮改变展示速度。F2/“重开测试”在正式投掷飞行阶段以外重开单摊。
-
-转向框打开时其他 UI 操作禁用。投掷、待处分、调整预算与结算的合法性由规则层校验，错误操作会显示原因。
-
-F5 或“保存画面”按钮截图，默认写到 `UnityEngine.Application.persistentDataPath/Screenshots/`。启动 Player 时可传 `-ringEvidence <绝对目录>` 指定截图目录；日志输出 `RING_SCREENSHOT` 路径。截图只记录画面，不代表该输入路径、三维判定或音频 QA 已通过。
-
-开发视觉检查可额外传 `-ringCaptureOnce`：该入口不发开摊/投掷等玩法命令，用相机与 RenderTexture 输出隔离场景图。它不包含 IMGUI 覆盖层，也不检查正常桌面键鼠。隔离相机图已生成并目检，采用图和版本见开发记录；首次锁屏下 ScreenCapture 黑屏仍保留其失败结论，不能把后续镜头图称为真实输入验收。
+2026-10-09 P0 的三项参数滑条、侧栏处分和开发构建已归档。[历史开发记录及旧构建清单](../../../../docs/development/proto-013/2026-10-09-p0.md)

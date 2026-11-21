@@ -1,0 +1,101 @@
+{
+  "blender": "5.3.0",
+  "assets": [
+    {
+      "id": "tin_pinwheel",
+      "size_XYZ_m": [
+        0.42,
+        0.31,
+        0.63
+      ],
+      "triangles": 532,
+      "materials": [
+        "P0_bamboo",
+        "P0_marigold",
+        "P0_milk",
+        "P0_teal",
+        "P0_turquoise",
+        "P0_vermilion"
+      ],
+      "blendSHA256": "5e47d9f49622827e0fb88aa8d0a1abe6d07ab4cfb4281428551fffb5b51dd13e",
+      "fbxSHA256": "7ab03dbea8bcf1197cf0be5580e0fa2dfb66206654e5d888f493077328dc3e31",
+      "runtimeSHA256": "7ab03dbea8bcf1197cf0be5580e0fa2dfb66206654e5d888f493077328dc3e31"
+    },
+    {
+      "id": "lucky_cat",
+      "size_XYZ_m": [
+        0.386,
+        0.293,
+        0.55
+      ],
+      "triangles": 4166,
+      "materials": [
+        "P0_charcoal",
+        "P0_copper",
+        "P0_glaze",
+        "P0_marigold",
+        "P0_vermilion"
+      ],
+      "blendSHA256": "578ef496173e76b73e606fbca093bf08644fa842b45094d8f64a97c8247de173",
+      "fbxSHA256": "c9898027348c8b9b0f5041fb7f8cdd95d41bd175415a77b55a961607b5d1b7f0",
+      "runtimeSHA256": "c9898027348c8b9b0f5041fb7f8cdd95d41bd175415a77b55a961607b5d1b7f0"
+    },
+    {
+      "id": "enamel_kettle",
+      "size_XYZ_m": [
+        0.4356,
+        0.346,
+        0.4468
+      ],
+      "triangles": 2216,
+      "materials": [
+        "P0_charcoal",
+        "P0_copper",
+        "P0_marigold",
+        "P0_turquoise"
+      ],
+      "blendSHA256": "1175cef996038013c4039a1af81ca0612c5bfbb6f0faa2971d5f9e3a2cb0d378",
+      "fbxSHA256": "597f58a2f8a62dfe8c3b09fb6f11b6016e2c75d7765976b85b5d3a5b67c4a7c9",
+      "runtimeSHA256": "597f58a2f8a62dfe8c3b09fb6f11b6016e2c75d7765976b85b5d3a5b67c4a7c9"
+    },
+    {
+      "id": "alarm_clock",
+      "size_XYZ_m": [
+        0.3655,
+        0.1425,
+        0.4373
+      ],
+      "triangles": 1956,
+      "materials": [
+        "P0_charcoal",
+        "P0_copper",
+        "P0_marigold",
+        "P0_milk",
+        "P0_teal",
+        "P0_vermilion"
+      ],
+      "blendSHA256": "6b27d41e2cbe196a81ab13f92aa51c1111c66ce090c839b8bf7fe10ee15011c6",
+      "fbxSHA256": "c7587a8d702bcfdf4fe1014b92e2a7912fe7f1fb67c315da063dd4547113c24d",
+      "runtimeSHA256": "c7587a8d702bcfdf4fe1014b92e2a7912fe7f1fb67c315da063dd4547113c24d"
+    },
+    {
+      "id": "buyback_basket",
+      "size_XYZ_m": [
+        1.235,
+        0.951,
+        0.525
+      ],
+      "triangles": 4336,
+      "materials": [
+        "P0_bamboo",
+        "P0_copper",
+        "P0_marigold",
+        "P0_milk",
+        "P0_turquoise"
+      ],
+      "blendSHA256": "9363c4f3a83fe50a06b7ec9fa1c924bc52f5a487fe4801cd04eccec5116a9c0b",
+      "fbxSHA256": "0620887dfbb8f08b2331dd9d5dd03363772349cc6914c8eec6d71a80c534c5f8",
+      "runtimeSHA256": "0620887dfbb8f08b2331dd9d5dd03363772349cc6914c8eec6d71a80c534c5f8"
+    }
+  ]
+}

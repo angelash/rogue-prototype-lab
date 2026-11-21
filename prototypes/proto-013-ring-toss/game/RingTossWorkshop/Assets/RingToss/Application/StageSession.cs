@@ -50,6 +50,9 @@ namespace RingToss.Application
         public ThrowInput3D LastInput3D { get; private set; }
         public int LastThrowNumber { get; private set; }
         public bool IsSuccess { get; private set; }
+        public int AssistedHits { get; private set; }
+        public int LongestStreak { get; private set; }
+        private int streak;
         public IReadOnlyList<SlotObject> Slots { get { return ActiveFlight3D != null ? ActiveFlight3D.Slots : ActiveFlight != null ? ActiveFlight.Slots : Array.AsReadOnly(slots); } }
         public int TheoreticalMaxReceipts
         {
@@ -167,7 +170,21 @@ namespace RingToss.Application
             if (Phase != StagePhase.Flying || flight == null) return;
             flight.Step(); if (flight.State == FlightState.Flying) return;
             lastSimulation = flight; replayInitialSlots = pendingInitialSlots; slots = flight.CopySlots();
-            if (IsThreeDimensional) { LastFlight3D = ActiveFlight3D; LastInput3D = pendingInput3D; ActiveFlight3D = null; }
+            if (IsThreeDimensional)
+            {
+                LastFlight3D = ActiveFlight3D; LastInput3D = pendingInput3D; ActiveFlight3D = null;
+                if (LastFlight3D.State == FlightState.HitPrize)
+                {
+                    LongestStreak = Math.Max(LongestStreak, ++streak);
+                    foreach (var contact in LastFlight3D.Events)
+                    {
+                        if (contact.Kind != PhysicsEventKind.FanImpulse && contact.Kind != PhysicsEventKind.BoardBounce) continue;
+                        if (++AssistedHits == 1) baseRemaining++;
+                        break;
+                    }
+                }
+                else streak = 0;
+            }
             else { LastFlight = ActiveFlight; LastInput = pendingInput; ActiveFlight = null; }
             Phase = flight.State == FlightState.HitPrize ? StagePhase.AwaitingDisposition : StagePhase.BetweenThrows;
         }

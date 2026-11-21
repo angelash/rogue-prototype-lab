@@ -1,0 +1,23 @@
+RING_PLAYER_READY mode=Riverside-0.7 font=True audio=7
+RING_ACTION Launched phase=Flying rings=7 receipts=0 wallet=0 tricks=0
+RING_THROW az=-25.25 el=45 speed=5.98
+RING_CONTACT PrizeHit slot=0 at=(-1.62, 0.65, 3.43)
+RING_PICK slot=0 grabbed=True at=(460.00, 352.00)
+RING_ACTION Retained phase=BetweenThrows rings=7 receipts=0 wallet=0 tricks=0
+RING_ACTION Launched phase=Flying rings=6 receipts=0 wallet=0 tricks=0
+RING_THROW az=-18.5 el=45 speed=6.98
+RING_CONTACT FanImpulse slot=-1 at=(-1.00, 1.95, 2.99)
+RING_CONTACT PrizeHit slot=3 at=(-1.62, 0.65, 5.65)
+RING_PICK slot=3 grabbed=True at=(521.00, 456.00)
+RING_ACTION Cashed phase=BetweenThrows rings=7 receipts=40 wallet=40 tricks=1
+RING_ACTION Launched phase=Flying rings=6 receipts=40 wallet=40 tricks=1
+RING_THROW az=0 el=45 speed=5.64
+RING_CONTACT PrizeHit slot=1 at=(0.00, 0.65, 3.39)
+RING_PICK slot=1 grabbed=True at=(644.00, 347.00)
+RING_ACTION Cashed phase=BetweenThrows rings=6 receipts=80 wallet=80 tricks=1
+RING_ACTION Launched phase=Flying rings=5 receipts=80 wallet=80 tricks=1
+RING_THROW az=0 el=45 speed=7.3
+RING_CONTACT PrizeHit slot=4 at=(0.00, 0.65, 5.58)
+RING_PICK slot=4 grabbed=True at=(668.00, 458.00)
+RING_ACTION Cashed phase=BetweenThrows rings=5 receipts=110 wallet=110 tricks=1
+RING_ACTION Settled phase=Ended rings=5 receipts=110 wallet=110 tricks=1

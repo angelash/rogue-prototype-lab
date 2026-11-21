@@ -14,7 +14,9 @@ $ringRunRoot = Join-Path $ringRepoRoot ('.local\unity\' + (Get-Date -Format 'yyy
 New-Item -ItemType Directory -Path $ringRunRoot -Force | Out-Null
 $ringLogPath = Join-Path $ringRunRoot 'unity.log'
 $ringResultsPath = Join-Path $ringRunRoot 'tests.xml'
-$ringArguments = @('-batchmode', '-nographics', '-projectPath', ('"' + $ringProject + '"'), '-logFile', ('"' + $ringLogPath + '"'))
+$ringArguments = @('-batchmode', '-projectPath', ('"' + $ringProject + '"'), '-logFile', ('"' + $ringLogPath + '"'))
+# Build imports meshes and compiles the shaders used by the Windows player.
+if ($Mode -ne 'Build') { $ringArguments += '-nographics' }
 if ($Mode -eq 'Test') {
     $ringArguments += @('-runTests', '-testPlatform', 'EditMode', '-testResults', ('"' + $ringResultsPath + '"'))
 } else {
@@ -33,5 +35,14 @@ if ($Mode -eq 'Test') {
         throw "Tests did not pass: $ringResultsPath"
     }
     Write-Output "UNITY_TEST_PASS total=$($ringTestRun.total) passed=$($ringTestRun.passed) report=$ringResultsPath"
+}
+if ($Mode -eq 'Build') {
+    $ringBuild = Join-Path $ringProject 'Builds\Riverside-0.7-Win64'
+    $ringExe = Join-Path $ringBuild 'RingTossWorkshop.exe'
+    $ringSummary = Get-Content -LiteralPath (Join-Path $ringBuild 'build-summary.json') -Raw | ConvertFrom-Json
+    if (($ringSummary.result -ne 'Succeeded') -or ($ringSummary.errors -ne 0) -or !(Test-Path -LiteralPath $ringExe -PathType Leaf)) {
+        throw "Missing or unsuccessful Windows build. Inspect $ringLogPath"
+    }
+    Write-Output "UNITY_PLAYER=$ringExe"
 }
 Write-Output "UNITY_EXIT=0 mode=$Mode"
