@@ -1,5 +1,7 @@
 # 126 收割机自己铺路：操作与界面合同
 
+适用于 0.3.0 的田块、车体和仓储交互、键鼠与其它设备映射见[当前操作](2026-11-21-direct-input.md)。以下是 2026-10-10 旧版合同。
+
 版本：v0.2；日期：2026-10-10。以下绑定已只读核对实际[HarvesterRuntime.cs](../../../prototypes/proto-126-harvester-paths/game/HarvesterPaths/Assets/HarvesterPaths/Presentation/HarvesterRuntime.cs)；Prepare、规则/存储39项及最终构建已通过，原生绑定/完整HUD/动态仍未验。事实见[开发记录](2026-10-10-slice-01.md)，规则/三轮账见[实施合同](implementation-plan.md)。
 
 ## 1. 当前实际绑定

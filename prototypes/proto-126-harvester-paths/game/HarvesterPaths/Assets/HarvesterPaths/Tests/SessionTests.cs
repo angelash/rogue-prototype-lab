@@ -35,6 +35,33 @@ namespace HarvesterPaths.Tests
             Assert.That(after.Vehicle.Fuel,Is.EqualTo(before.Vehicle.Fuel));Assert.That(after.Vehicle.Grain,Is.EqualTo(before.Vehicle.Grain));Assert.That(after.Vehicle.Straw,Is.EqualTo(before.Vehicle.Straw));
             Assert.That(after.Wallet,Is.EqualTo(before.Wallet));Assert.That(after.HarvestedCrops,Is.EqualTo(before.HarvestedCrops));
         }
+        [Test] public void FieldClicksFollowHeadingAndTheCutStubbleBecomesDrivable()
+        {
+            var s=Session.CreatePrototype();
+            var before=s.State;
+            Assert.AreEqual(FieldIntent.Harvest,s.FieldAction(2,1,false));
+            Assert.AreEqual(FieldIntent.None,s.FieldAction(2,2,false));
+            Assert.AreEqual(FieldIntent.None,s.FieldAction(0,1,false));
+            Assert.AreEqual(FieldIntent.None,s.FieldAction(-1,1,true));
+            Assert.AreEqual(FieldIntent.TurnLeft,s.FieldAction(1,2,false));
+            Assert.AreEqual(FieldIntent.TurnRight,s.FieldAction(1,0,false));
+            Assert.AreEqual(FieldIntent.Convert,s.FieldAction(1,1,true));
+            EqualCheckpoint(before,s.State);
+            Ok(s.Harvest());
+            Assert.AreEqual(FieldIntent.Drive,s.FieldAction(2,1,false));
+            Ok(s.MoveForward());
+            Assert.AreEqual(FieldIntent.Pave,s.FieldAction(3,1,true));
+            Assert.AreEqual(FieldIntent.None,s.FieldAction(3,2,true));
+        }
+        [Test] public void WideFieldClickUsesActualCutWidthAndCargoRule()
+        {
+            var s=Session.CreatePrototype(ModuleKind.WideHead);
+            Assert.AreEqual(FieldIntent.Harvest,s.FieldAction(2,2,false));
+            Assert.That(s.PreviewHarvest().GrainProduced,Is.EqualTo(2));
+            Ok(s.Harvest());
+            Assert.AreEqual(FieldIntent.None,s.FieldAction(2,2,false));
+            Assert.That(s.State.Vehicle.Grain,Is.EqualTo(2));
+        }
         [Test] public void NoneGoldenAllThreeRoundsClosesIndependentLedgers()
         {
             var s=Session.CreatePrototype();FirstRound(s);

@@ -18,6 +18,7 @@ namespace HarvesterPaths
         private Font font;
         private Transform childRoot, vehicleRoot, vehicleFacing, vehicleModel, cargoRoot, previewRoot, fuelFill;
         private TextMesh cargoCount, moduleLabel, depotStock;
+        private HarvesterCellPick vehiclePick;
         private ModuleKind shownModule;
         private bool vehicleBuilt;
         private string lastCargoSignature, lastPreviewSignature;
@@ -39,6 +40,7 @@ namespace HarvesterPaths
             childRoot = new GameObject("HarvesterFarm_OriginalArt").transform;
             BuildPalette(); ConfigureCameraAndLight(); BuildField(); BuildDepot(); BuildModuleSamples();
             vehicleRoot = Empty("ActualVehicleCell", childRoot, Vector3.zero);
+            vehiclePick = AddPick(vehicleRoot, FieldFixture.Vehicle, new Vector3(0,.34f,0),new Vector3(.53f,.65f,.54f));
             vehicleFacing = Empty("ActualVehicleFacing", vehicleRoot, Vector3.zero);
             vehicleModel = Empty("ActualSelectedModule", vehicleFacing, Vector3.zero);
             moduleLabel = Caption("VehicleModuleLabel", "基础机", vehicleRoot, new Vector3(0, 1.04f, 0), .18f, .74f).GetComponentInChildren<TextMesh>();
@@ -56,19 +58,27 @@ namespace HarvesterPaths
             return camera == null ? Vector3.zero : camera.WorldToScreenPoint(CellPosition(x, y) + Vector3.up * .14f);
         }
 
-        public bool TryPick(Vector2 screenPoint, out int x, out int y)
+        public HarvesterCellPick Pick(Vector2 screenPoint)
         {
-            x = y = -1;
-            if (camera == null || !camera.pixelRect.Contains(screenPoint)) return false;
+            if (camera == null || !camera.pixelRect.Contains(screenPoint)) return null;
             RaycastHit[] hits = Physics.RaycastAll(camera.ScreenPointToRay(screenPoint), 50f);
             Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
             foreach (RaycastHit hit in hits)
             {
                 HarvesterCellPick pick = hit.collider.GetComponent<HarvesterCellPick>();
                 if (pick == null) continue;
-                x = pick.X; y = pick.Y; return true;
+                return pick;
             }
-            return false;
+            return null;
+        }
+
+        static HarvesterCellPick AddPick(Transform root, FieldFixture fixture, Vector3 center, Vector3 size)
+        {
+            var box=root.gameObject.AddComponent<BoxCollider>();
+            box.center=center; box.size=size;
+            var pick=root.gameObject.AddComponent<HarvesterCellPick>();
+            pick.Fixture=fixture;
+            return pick;
         }
 
         public void Render(Session session, int selectedX, int selectedY)
@@ -96,6 +106,7 @@ namespace HarvesterPaths
                 lastCargoSignature = null;
             }
             vehicleRoot.position = CellPosition(vehicle.X, vehicle.Y);
+            vehiclePick.X=vehicle.X; vehiclePick.Y=vehicle.Y;
             vehicleFacing.localRotation = Quaternion.Euler(0, (int)vehicle.Facing * 90, 0);
             moduleLabel.text = Rules.ModuleName(vehicle.Module); moduleLabel.transform.parent.rotation = camera.transform.rotation;
             float fuel = Mathf.Clamp01(vehicle.Fuel / (float)Rules.MaxFuel);
@@ -127,11 +138,16 @@ namespace HarvesterPaths
                 Text("Column_" + x, (x + 1).ToString(), childRoot, new Vector3(CellPosition(x, 0).x, .10f, -3.97f), .22f, "cream").rotation = camera.transform.rotation;
             for (int y = 0; y < Rules.Height; y++)
                 Text("Row_" + y, (y + 1).ToString(), childRoot, new Vector3(4.07f, .10f, CellPosition(0, y).z), .22f, "cream").rotation = camera.transform.rotation;
-            Text("FieldLegend", "蓝框：切幅  /  金角：本次作物  /  白圈：铺路点", childRoot, new Vector3(0, .13f, -4.44f), .18f, "cream").rotation = camera.transform.rotation;
+            Text("FieldLegend", "蓝框  割幅     金角  待收作物     白圈  指向田格", childRoot, new Vector3(0, .13f, -4.44f), .18f, "cream").rotation = camera.transform.rotation;
         }
 
         private void BuildCrop(Transform root)
         {
+            Transform ears=Empty("PickWheatHeads",root,Vector3.zero);
+            var tile=root.parent;
+            var cell=AddPick(ears,FieldFixture.Cell,new Vector3(0,.31f,0),new Vector3(.47f,.45f,.37f));
+            cell.X=Mathf.RoundToInt(tile.localPosition.x/CellSize+(Rules.Width-1)*.5f);
+            cell.Y=Mathf.RoundToInt(tile.localPosition.z/CellSize+(Rules.Height-1)*.5f);
             for (int i = 0; i < 5; i++)
             {
                 float x = -.19f + i % 3 * .19f, z = -.10f + i / 3 * .22f;
@@ -263,6 +279,7 @@ namespace HarvesterPaths
             Transform ring = OvalBand("DepotCircle", childRoot, .32f, .32f, .026f, .015f, "cream"); ring.position = p + Vector3.up * .026f;
             Caption("DepotCellLabel", "仓", childRoot, p + new Vector3(-.28f, .085f, -.28f), .16f, .22f).rotation = camera.transform.rotation;
             Transform barn = Empty("DepotBarnOutsideGrid", childRoot, new Vector3(-4.75f, .01f, p.z));
+            AddPick(barn,FieldFixture.GrainBarn,new Vector3(0,.58f,0),new Vector3(1.08f,1.16f,1.05f));
             RoundedBox("BarnCreamWalls", barn, new Vector3(0, .46f, 0), new Vector3(1.02f, .90f, 1.03f), .065f, "cream");
             RoundedBox("BarnBlueDoor", barn, new Vector3(0, .35f, -.53f), new Vector3(.47f, .63f, .030f), .022f, "depot");
             foreach (int side in new[] { -1, 1 })
@@ -273,6 +290,18 @@ namespace HarvesterPaths
             Caption("DepotBarnTitle", "粮仓", childRoot, new Vector3(-4.75f, 1.48f, p.z), .23f, .66f).rotation = camera.transform.rotation;
             depotStock = Caption("ActualDepotStraw", "库存秸 0", childRoot, new Vector3(-4.75f, 1.16f, p.z - .58f), .16f, .95f).GetComponentInChildren<TextMesh>();
             depotStock.transform.parent.rotation = camera.transform.rotation;
+            var rack=Empty("StrawReceivingRack",childRoot,new Vector3(-4.75f,.03f,p.z+2.12f));
+            RoundedBox("TimberPallet",rack,new Vector3(0,.10f,0),new Vector3(.98f,.16f,.69f),.04f,"wood");
+            for(int i=0;i<3;i++)
+                Cylinder("BoundBale",rack,new Vector3(i==2?0:(i-.5f)*.36f,i==2?.50f:.29f,0),.19f,.65f,"grain",Vector3.forward);
+            AddPick(rack,FieldFixture.StrawRack,new Vector3(0,.35f,0),new Vector3(1,.72f,.75f));
+            Caption("StrawSign","秸秆垛",rack,new Vector3(0,.92f,0),.20f,.83f).rotation=camera.transform.rotation;
+            var pump=Empty("FuelPump",childRoot,new Vector3(-4.75f,.03f,p.z+4.16f));
+            RoundedBox("PumpFoot",pump,new Vector3(0,.07f,0),new Vector3(.76f,.14f,.57f),.04f,"depot");
+            RoundedBox("FuelColumn",pump,new Vector3(0,.44f,0),new Vector3(.52f,.73f,.43f),.055f,"fuel");
+            RoundedBox("PumpMeter",pump,new Vector3(0,.63f,-.22f),new Vector3(.35f,.18f,.05f),.014f,"cream");
+            AddPick(pump,FieldFixture.FuelPump,new Vector3(0,.44f,0),new Vector3(.78f,.89f,.63f));
+            Caption("PumpSign","油泵",pump,new Vector3(0,1.01f,0),.20f,.63f).rotation=camera.transform.rotation;
         }
 
         private void BuildModuleSamples()
@@ -281,6 +310,8 @@ namespace HarvesterPaths
             for (int i = 0; i < modules.Length; i++)
             {
                 Transform sample = Empty("OffGridModuleSample_" + modules[i], childRoot, new Vector3(-2.50f + i * 2.50f, .05f, 4.15f));
+                var pick=AddPick(sample,FieldFixture.Module,new Vector3(0,.22f,0),new Vector3(1.24f,.55f,.6f));
+                pick.Module=modules[i];
                 RoundedBox("ModuleDisplayStand", sample, new Vector3(0, .045f, 0), new Vector3(1.20f, .09f, .54f), .064f, "depot");
                 Transform model = Empty("ExplanatoryModuleShape", sample, new Vector3(0, .08f, 0)); model.localScale = Vector3.one * .42f;
                 if (modules[i] == ModuleKind.Roller) BuildRunningGear(model, true);
@@ -529,5 +560,6 @@ namespace HarvesterPaths
         }
     }
 
-    public sealed class HarvesterCellPick : MonoBehaviour { public int X, Y; }
+    public enum FieldFixture { Cell, Vehicle, GrainBarn, StrawRack, FuelPump, Module }
+    public sealed class HarvesterCellPick : MonoBehaviour { public int X, Y; public FieldFixture Fixture; public ModuleKind Module; }
 }

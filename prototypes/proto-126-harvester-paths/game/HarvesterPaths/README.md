@@ -1,5 +1,9 @@
 # HarvesterPaths / 收割机自己铺路
 
+当前 Windows 版本 0.3.0。下方 Build 命令输出 `Builds/FieldControls-0.3-Win64/HarvesterPaths.exe`。键鼠可在真实田块与仓储模型上作业，`-harvestPractice` 使用独立练习档。[本版操作与验收](../../../../docs/development/proto-126/2026-11-21-direct-input.md)。
+
+## 2026-10-10 首次纵切与规则
+
 版本：0.2.0-slice；日期：2026-10-10。Unity2022.3.62f3c1/revision1623fc0bbb97，Windows x64 Mono PC单机。Prepare、39/39正式测试（35规则+4存储）、最终普通Mono构建0错0警告及标签修正后初态相机已核对，证据见[实际记录](../../../../docs/development/proto-126/2026-10-10-slice-01.md)；原生/动态/完整HUD/听感与HRV-H01–03未验，不宣称完整纵切或Steam发行。
 
 ## 作品与规则

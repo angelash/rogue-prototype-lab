@@ -28,6 +28,27 @@ namespace HarvesterPaths
             if(!Enum.IsDefined(typeof(ModuleKind),module))throw new ArgumentOutOfRangeException("module");return new Session(module);
         }
         public Session Retry() { return new Session(state.InitialModule); }
+
+        // One click issues at most one vehicle command, including turns.
+        public FieldIntent FieldAction(int x, int y, bool secondary)
+        {
+            if (!Rules.InBounds(x,y)) return FieldIntent.None;
+            var vehicle=state.Vehicle;
+            int dx=x-vehicle.X, dy=y-vehicle.Y;
+            var kind=state.Tiles[Rules.CellId(x,y)].Kind;
+            if (secondary)
+            {
+                if(dx==0 && dy==0) return FieldIntent.Convert;
+                return kind==TileKind.Mud && Math.Abs(dx)+Math.Abs(dy)==1 ? FieldIntent.Pave : FieldIntent.None;
+            }
+            if (kind==TileKind.Crop && Rules.HarvestCoverage(vehicle.X,vehicle.Y,vehicle.Facing,vehicle.Module)
+                    .Any(cell=>cell.X==x && cell.Y==y)) return FieldIntent.Harvest;
+            GridPoint forward=Rules.Delta(vehicle.Facing);
+            if (dx==forward.X && dy==forward.Y) return FieldIntent.Drive;
+            if (dx==-forward.Y && dy==forward.X) return FieldIntent.TurnLeft;
+            if (dx==forward.Y && dy==-forward.X) return FieldIntent.TurnRight;
+            return FieldIntent.None;
+        }
         public CommandResult MoveForward(string commandId=null) { return Execute(CommandKind.MoveForward,0,0,commandId); }
         public CommandResult Turn(int quarterTurns,string commandId=null) { return Execute(CommandKind.Turn,quarterTurns,0,commandId); }
         public CommandResult Harvest(string commandId=null) { return Execute(CommandKind.Harvest,0,0,commandId); }

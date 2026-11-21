@@ -50,6 +50,7 @@ namespace HarvesterPaths
     public enum Phase { Active, RoundComplete, Finished }
     public enum RoundOutcome { None, Completed, Failed }
     public enum Direction { Up, Right, Down, Left }
+    public enum FieldIntent { None, Drive, Harvest, TurnLeft, TurnRight, Pave, Convert }
     public enum TileKind { Crop, Ground, Mud }
     public enum ModuleKind { None, Roller, WideHead, CargoBox }
     public enum CommandKind { MoveForward, Turn, Harvest, Deliver, UnloadStraw, Refuel, ConvertStraw, Pave, ContinueRound }

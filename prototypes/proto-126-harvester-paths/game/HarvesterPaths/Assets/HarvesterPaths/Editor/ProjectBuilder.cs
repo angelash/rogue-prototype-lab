@@ -13,7 +13,7 @@ public static class ProjectBuilder {
         EditorBuildSettings.scenes=new[]{new EditorBuildSettingsScene(Scene,true)};
         EditorSettings.serializationMode=SerializationMode.ForceText;
         PlayerSettings.companyName="Rogue Prototype Lab"; PlayerSettings.productName="Harvester Paths Prototype";
-        PlayerSettings.bundleVersion="0.2.0-slice"; PlayerSettings.defaultScreenWidth=1280; PlayerSettings.defaultScreenHeight=720;
+        PlayerSettings.bundleVersion="0.3.0"; PlayerSettings.defaultScreenWidth=1280; PlayerSettings.defaultScreenHeight=720;
         PlayerSettings.fullScreenMode=FullScreenMode.Windowed; PlayerSettings.runInBackground=false;
         PlayerSettings.SetScriptingBackend(NamedBuildTarget.Standalone,ScriptingImplementation.Mono2x);
         // Procedural scenes have no serialized renderer to retain their shader.
@@ -27,7 +27,7 @@ public static class ProjectBuilder {
         AssetDatabase.SaveAssets(); Debug.Log("PREPARE_OK HarvesterPaths Unity="+Application.unityVersion);
     }
     public static void BuildWindows() {
-        Prepare(); string output=Path.GetFullPath(Path.Combine(Application.dataPath,"..","Builds","Windows64")); Directory.CreateDirectory(output);
+        Prepare(); string output=Path.GetFullPath(Path.Combine(Application.dataPath,"..","Builds","FieldControls-0.3-Win64")); Directory.CreateDirectory(output);
         var r=BuildPipeline.BuildPlayer(new BuildPlayerOptions {scenes=new[]{Scene},locationPathName=Path.Combine(output,"HarvesterPaths.exe"),target=BuildTarget.StandaloneWindows64,options=BuildOptions.StrictMode});
         File.WriteAllText(Path.Combine(output,"build-summary.json"),JsonUtility.ToJson(new Summary {unityVersion=Application.unityVersion,result=r.summary.result.ToString(),totalBytes=r.summary.totalSize,errors=(int)r.summary.totalErrors,warnings=(int)r.summary.totalWarnings,builtAtUtc=DateTime.UtcNow.ToString("o")},true));
         foreach(var step in r.steps) foreach(var message in step.messages)

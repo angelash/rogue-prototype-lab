@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="42" result="Passed" total="42" passed="42" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-21 15:41:57Z" end-time="2026-11-21 15:42:02Z" duration="5.1187014">
+  <test-suite type="TestSuite" id="1000" name="Harvester Paths Prototype" fullname="Harvester Paths Prototype" runstate="Runnable" testcasecount="42" result="Passed" start-time="2026-11-21 15:41:57Z" end-time="2026-11-21 15:42:02Z" duration="5.118701" total="42" passed="42" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1050" name="HarvesterPaths.Tests.EditMode.dll" fullname="F:/workspace/rogue-prototype-lab/prototypes/proto-126-harvester-paths/game/HarvesterPaths/Library/ScriptAssemblies/HarvesterPaths.Tests.EditMode.dll" runstate="Runnable" testcasecount="42" result="Passed" start-time="2026-11-21 15:42:00Z" end-time="2026-11-21 15:42:02Z" duration="1.979853" total="42" passed="42" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="43176" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+      <test-suite type="TestSuite" id="1051" name="HarvesterPaths" fullname="HarvesterPaths" runstate="Runnable" testcasecount="42" result="Passed" start-time="2026-11-21 15:42:00Z" end-time="2026-11-21 15:42:02Z" duration="1.947958" total="42" passed="42" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+        <test-suite type="TestSuite" id="1052" name="Tests" fullname="HarvesterPaths.Tests" runstate="Runnable" testcasecount="42" result="Passed" start-time="2026-11-21 15:42:00Z" end-time="2026-11-21 15:42:02Z" duration="1.939520" total="42" passed="42" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+          <test-suite type="TestFixture" id="1001" name="FieldPointerTests" fullname="HarvesterPaths.Tests.FieldPointerTests" classname="HarvesterPaths.Tests.FieldPointerTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-11-21 15:42:00Z" end-time="2026-11-21 15:42:02Z" duration="1.158991" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+            <test-case id="1002" name="ProjectedFarmClicksCutDeliverUnloadRefuelAndDrive" fullname="HarvesterPaths.Tests.FieldPointerTests.ProjectedFarmClicksCutDeliverUnloadRefuelAndDrive" methodname="ProjectedFarmClicksCutDeliverUnloadRefuelAndDrive" classname="HarvesterPaths.Tests.FieldPointerTests" runstate="Runnable" seed="469182454" result="Passed" start-time="2026-11-21 15:42:00Z" end-time="2026-11-21 15:42:02Z" duration="1.088661" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+              </properties>
+              <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=126 ok=True round=1
+GAME_COMMAND project=126 ok=True round=1 actions=23 fuel=23 grain=1 straw=1 delivered=0 reason=实际作物整次收割，地块成为通路；粮秸各+1
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=126 ok=True round=1
+GAME_COMMAND project=126 ok=True round=1 actions=22 fuel=23 grain=0 straw=1 delivered=1 reason=实际交粮1，现金+2，本轮1/3
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=126 ok=True round=1
+GAME_COMMAND project=126 ok=True round=1 actions=21 fuel=23 grain=0 straw=0 delivered=1 reason=车载秸进入仓库1；只入库记账，不能远程转换或铺路
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=126 ok=True round=1
+GAME_COMMAND project=126 ok=True round=1 actions=20 fuel=24 grain=0 straw=0 delivered=1 reason=补油实际+1，现金-2；行动预算不增加
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=126 ok=True round=1
+GAME_COMMAND project=126 ok=True round=1 actions=19 fuel=23 grain=0 straw=0 delivered=1 reason=实际前进；目标(3,2)
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=126 ok=True round=1
+GAME_COMMAND project=126 ok=True round=1 actions=18 fuel=23 grain=0 straw=0 delivered=1 reason=转向上
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SCENE_INPUT_QA 126 cut, deliver, unload, refuel, drive, turn; actionsLeft=18
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1003" name="PersistenceTests" fullname="HarvesterPaths.Tests.PersistenceTests" classname="HarvesterPaths.Tests.PersistenceTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.507895" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1005" name="InterruptedSaveLeavesOldCompleteField" fullname="HarvesterPaths.Tests.PersistenceTests.InterruptedSaveLeavesOldCompleteField" methodname="InterruptedSaveLeavesOldCompleteField" classname="HarvesterPaths.Tests.PersistenceTests" runstate="Runnable" seed="927127384" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.112251" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1006" name="InvalidNewWalletNeverReplacesLegalResourceLedger" fullname="HarvesterPaths.Tests.PersistenceTests.InvalidNewWalletNeverReplacesLegalResourceLedger" methodname="InvalidNewWalletNeverReplacesLegalResourceLedger" classname="HarvesterPaths.Tests.PersistenceTests" runstate="Runnable" seed="745043310" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.082414" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1007" name="RecoveryThenSavePreservesOnlyValidOldField" fullname="HarvesterPaths.Tests.PersistenceTests.RecoveryThenSavePreservesOnlyValidOldField" methodname="RecoveryThenSavePreservesOnlyValidOldField" classname="HarvesterPaths.Tests.PersistenceTests" runstate="Runnable" seed="1232808163" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.208270" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1004" name="RestoredRoundVehicleAndPersistentFieldMatchCommittedAction" fullname="HarvesterPaths.Tests.PersistenceTests.RestoredRoundVehicleAndPersistentFieldMatchCommittedAction" methodname="RestoredRoundVehicleAndPersistentFieldMatchCommittedAction" classname="HarvesterPaths.Tests.PersistenceTests" runstate="Runnable" seed="1270021122" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.091633" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1008" name="SessionTests" fullname="HarvesterPaths.Tests.SessionTests" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" testcasecount="37" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.259616" total="37" passed="37" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1037" name="BudgetExhaustionFailsAndRetryResetsWholeRun" fullname="HarvesterPaths.Tests.SessionTests.BudgetExhaustionFailsAndRetryResetsWholeRun" methodname="BudgetExhaustionFailsAndRetryResetsWholeRun" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="958530542" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.003575" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1038" name="CompletedRoundOnlyAllowsOldBudgetMaintenanceAndCapacityCheckedContinue" fullname="HarvesterPaths.Tests.SessionTests.CompletedRoundOnlyAllowsOldBudgetMaintenanceAndCapacityCheckedContinue" methodname="CompletedRoundOnlyAllowsOldBudgetMaintenanceAndCapacityCheckedContinue" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="768062228" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.005875" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1026" name="DeliveryAmountOutsideActualCargoOrOrderRejects" fullname="HarvesterPaths.Tests.SessionTests.DeliveryAmountOutsideActualCargoOrOrderRejects" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.004193" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1023" name="DeliveryAmountOutsideActualCargoOrOrderRejects(0)" fullname="HarvesterPaths.Tests.SessionTests.DeliveryAmountOutsideActualCargoOrOrderRejects(0)" methodname="DeliveryAmountOutsideActualCargoOrOrderRejects" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="163326322" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000975" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1024" name="DeliveryAmountOutsideActualCargoOrOrderRejects(-1)" fullname="HarvesterPaths.Tests.SessionTests.DeliveryAmountOutsideActualCargoOrOrderRejects(-1)" methodname="DeliveryAmountOutsideActualCargoOrOrderRejects" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1478196003" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000623" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1025" name="DeliveryAmountOutsideActualCargoOrOrderRejects(4)" fullname="HarvesterPaths.Tests.SessionTests.DeliveryAmountOutsideActualCargoOrOrderRejects(4)" methodname="DeliveryAmountOutsideActualCargoOrOrderRejects" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="485725438" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000468" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1027" name="DepotCommandsCannotRunRemotely" fullname="HarvesterPaths.Tests.SessionTests.DepotCommandsCannotRunRemotely" methodname="DepotCommandsCannotRunRemotely" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="2079103819" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.001864" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1049" name="FailedRunRestoreIsSafeAndRestoredDuplicateCommandDoesNotConsumeAgain" fullname="HarvesterPaths.Tests.SessionTests.FailedRunRestoreIsSafeAndRestoredDuplicateCommandDoesNotConsumeAgain" methodname="FailedRunRestoreIsSafeAndRestoredDuplicateCommandDoesNotConsumeAgain" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="816310074" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.023931" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1009" name="FieldClicksFollowHeadingAndTheCutStubbleBecomesDrivable" fullname="HarvesterPaths.Tests.SessionTests.FieldClicksFollowHeadingAndTheCutStubbleBecomesDrivable" methodname="FieldClicksFollowHeadingAndTheCutStubbleBecomesDrivable" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="2102963008" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.001921" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1036" name="FinalActionDeliveryCompletesAllThreeAtZeroBudget" fullname="HarvesterPaths.Tests.SessionTests.FinalActionDeliveryCompletesAllThreeAtZeroBudget" methodname="FinalActionDeliveryCompletesAllThreeAtZeroBudget" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1487153088" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.008038" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1040" name="FullReplayRestoreAtRoundBoundaryAndActiveRunContinuesIdentically" fullname="HarvesterPaths.Tests.SessionTests.FullReplayRestoreAtRoundBoundaryAndActiveRunContinuesIdentically" methodname="FullReplayRestoreAtRoundBoundaryAndActiveRunContinuesIdentically" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1718347870" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.051922" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1012" name="HarvestChangesPassageAndCannotProduceTwice" fullname="HarvesterPaths.Tests.SessionTests.HarvestChangesPassageAndCannotProduceTwice" methodname="HarvestChangesPassageAndCannotProduceTwice" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="338754882" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.005420" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1021" name="InvalidPaveTargetsDoNotConsumeCargoOrBudget" fullname="HarvesterPaths.Tests.SessionTests.InvalidPaveTargetsDoNotConsumeCargoOrBudget" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.007992" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1017" name="InvalidPaveTargetsDoNotConsumeCargoOrBudget(-1,0)" fullname="HarvesterPaths.Tests.SessionTests.InvalidPaveTargetsDoNotConsumeCargoOrBudget(-1,0)" methodname="InvalidPaveTargetsDoNotConsumeCargoOrBudget" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="915905945" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.002712" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1018" name="InvalidPaveTargetsDoNotConsumeCargoOrBudget(10,0)" fullname="HarvesterPaths.Tests.SessionTests.InvalidPaveTargetsDoNotConsumeCargoOrBudget(10,0)" methodname="InvalidPaveTargetsDoNotConsumeCargoOrBudget" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="174507747" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000581" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1019" name="InvalidPaveTargetsDoNotConsumeCargoOrBudget(2,1)" fullname="HarvesterPaths.Tests.SessionTests.InvalidPaveTargetsDoNotConsumeCargoOrBudget(2,1)" methodname="InvalidPaveTargetsDoNotConsumeCargoOrBudget" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="732993058" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000500" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1020" name="InvalidPaveTargetsDoNotConsumeCargoOrBudget(8,8)" fullname="HarvesterPaths.Tests.SessionTests.InvalidPaveTargetsDoNotConsumeCargoOrBudget(8,8)" methodname="InvalidPaveTargetsDoNotConsumeCargoOrBudget" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1198476319" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000607" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1035" name="LastActionDeliveryCompletesRoundBeforeDeadlineAndContinuePreservesCargo" fullname="HarvesterPaths.Tests.SessionTests.LastActionDeliveryCompletesRoundBeforeDeadlineAndContinuePreservesCargo" methodname="LastActionDeliveryCompletesRoundBeforeDeadlineAndContinuePreservesCargo" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="330889542" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.002195" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1032" name="ModulesExposeCapacityAndMudCostsFromSameInitialField" fullname="HarvesterPaths.Tests.SessionTests.ModulesExposeCapacityAndMudCostsFromSameInitialField" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" testcasecount="4" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.010246" total="4" passed="4" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1028" name="ModulesExposeCapacityAndMudCostsFromSameInitialField(None,6,2,3)" fullname="HarvesterPaths.Tests.SessionTests.ModulesExposeCapacityAndMudCostsFromSameInitialField(None,6,2,3)" methodname="ModulesExposeCapacityAndMudCostsFromSameInitialField" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1825000534" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.001830" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1029" name="ModulesExposeCapacityAndMudCostsFromSameInitialField(Roller,4,1,1)" fullname="HarvesterPaths.Tests.SessionTests.ModulesExposeCapacityAndMudCostsFromSameInitialField(Roller,4,1,1)" methodname="ModulesExposeCapacityAndMudCostsFromSameInitialField" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1593969075" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000491" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1030" name="ModulesExposeCapacityAndMudCostsFromSameInitialField(WideHead,6,2,3)" fullname="HarvesterPaths.Tests.SessionTests.ModulesExposeCapacityAndMudCostsFromSameInitialField(WideHead,6,2,3)" methodname="ModulesExposeCapacityAndMudCostsFromSameInitialField" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1435339656" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000469" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1031" name="ModulesExposeCapacityAndMudCostsFromSameInitialField(CargoBox,10,2,4)" fullname="HarvesterPaths.Tests.SessionTests.ModulesExposeCapacityAndMudCostsFromSameInitialField(CargoBox,10,2,4)" methodname="ModulesExposeCapacityAndMudCostsFromSameInitialField" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="79345287" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000413" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1014" name="NarrowFullCargoRejectsWholeHarvest" fullname="HarvesterPaths.Tests.SessionTests.NarrowFullCargoRejectsWholeHarvest" methodname="NarrowFullCargoRejectsWholeHarvest" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="2074267546" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.001121" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1011" name="NoneGoldenAllThreeRoundsClosesIndependentLedgers" fullname="HarvesterPaths.Tests.SessionTests.NoneGoldenAllThreeRoundsClosesIndependentLedgers" methodname="NoneGoldenAllThreeRoundsClosesIndependentLedgers" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1079725614" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.007473" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1022" name="PartialDeliverAndRefuelHaveSeparateCostsNoFreeDeadline" fullname="HarvesterPaths.Tests.SessionTests.PartialDeliverAndRefuelHaveSeparateCostsNoFreeDeadline" methodname="PartialDeliverAndRefuelHaveSeparateCostsNoFreeDeadline" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="544644546" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.002633" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1016" name="PavingChangesActualDriveCostAndPersistsNextRound" fullname="HarvesterPaths.Tests.SessionTests.PavingChangesActualDriveCostAndPersistsNextRound" methodname="PavingChangesActualDriveCostAndPersistsNextRound" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1231945203" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.001653" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1047" name="RestoreRejectsForgedButOtherwisePlausibleState" fullname="HarvesterPaths.Tests.SessionTests.RestoreRejectsForgedButOtherwisePlausibleState" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.077848" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1041" name="RestoreRejectsForgedButOtherwisePlausibleState(&quot;fuel&quot;)" fullname="HarvesterPaths.Tests.SessionTests.RestoreRejectsForgedButOtherwisePlausibleState(&quot;fuel&quot;)" methodname="RestoreRejectsForgedButOtherwisePlausibleState" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1585645647" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.015820" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1042" name="RestoreRejectsForgedButOtherwisePlausibleState(&quot;phase&quot;)" fullname="HarvesterPaths.Tests.SessionTests.RestoreRejectsForgedButOtherwisePlausibleState(&quot;phase&quot;)" methodname="RestoreRejectsForgedButOtherwisePlausibleState" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1247809379" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.018495" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1043" name="RestoreRejectsForgedButOtherwisePlausibleState(&quot;tile&quot;)" fullname="HarvesterPaths.Tests.SessionTests.RestoreRejectsForgedButOtherwisePlausibleState(&quot;tile&quot;)" methodname="RestoreRejectsForgedButOtherwisePlausibleState" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1554759273" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.013556" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1044" name="RestoreRejectsForgedButOtherwisePlausibleState(&quot;wallet&quot;)" fullname="HarvesterPaths.Tests.SessionTests.RestoreRejectsForgedButOtherwisePlausibleState(&quot;wallet&quot;)" methodname="RestoreRejectsForgedButOtherwisePlausibleState" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="622072441" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.013808" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1045" name="RestoreRejectsForgedButOtherwisePlausibleState(&quot;argument&quot;)" fullname="HarvesterPaths.Tests.SessionTests.RestoreRejectsForgedButOtherwisePlausibleState(&quot;argument&quot;)" methodname="RestoreRejectsForgedButOtherwisePlausibleState" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="315306707" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000771" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1046" name="RestoreRejectsForgedButOtherwisePlausibleState(&quot;round&quot;)" fullname="HarvesterPaths.Tests.SessionTests.RestoreRejectsForgedButOtherwisePlausibleState(&quot;round&quot;)" methodname="RestoreRejectsForgedButOtherwisePlausibleState" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1085949392" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.010950" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1015" name="SameStrawBranchesConvertOrPaveAndCannotPayBoth" fullname="HarvesterPaths.Tests.SessionTests.SameStrawBranchesConvertOrPaveAndCannotPayBoth" methodname="SameStrawBranchesConvertOrPaveAndCannotPayBoth" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1351354380" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.009403" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1039" name="StateAndPreviewAreDetachedAndRepeatedCommandIdHasNoReward" fullname="HarvesterPaths.Tests.SessionTests.StateAndPreviewAreDetachedAndRepeatedCommandIdHasNoReward" methodname="StateAndPreviewAreDetachedAndRepeatedCommandIdHasNoReward" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="2116996279" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.001214" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1048" name="UnknownVersionAndMalformedArraysAreRejectedWithoutThrowing" fullname="HarvesterPaths.Tests.SessionTests.UnknownVersionAndMalformedArraysAreRejectedWithoutThrowing" methodname="UnknownVersionAndMalformedArraysAreRejectedWithoutThrowing" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1281537269" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000987" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1010" name="WideFieldClickUsesActualCutWidthAndCargoRule" fullname="HarvesterPaths.Tests.SessionTests.WideFieldClickUsesActualCutWidthAndCargoRule" methodname="WideFieldClickUsesActualCutWidthAndCargoRule" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="790248569" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.000770" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1013" name="WideHarvestMustFitEveryActualTargetWithoutPartialChanges" fullname="HarvesterPaths.Tests.SessionTests.WideHarvestMustFitEveryActualTargetWithoutPartialChanges" methodname="WideHarvestMustFitEveryActualTargetWithoutPartialChanges" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="414048101" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.002510" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1033" name="WideHeadPaysForWiderHarvestAndTurnCannotSwitchToNarrow" fullname="HarvesterPaths.Tests.SessionTests.WideHeadPaysForWiderHarvestAndTurnCannotSwitchToNarrow" methodname="WideHeadPaysForWiderHarvestAndTurnCannotSwitchToNarrow" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="713246499" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.001827" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1034" name="ZeroFuelAllowsZeroFuelTurnUntilFixedActionDeadline" fullname="HarvesterPaths.Tests.SessionTests.ZeroFuelAllowsZeroFuelTurnUntilFixedActionDeadline" methodname="ZeroFuelAllowsZeroFuelTurnUntilFixedActionDeadline" classname="HarvesterPaths.Tests.SessionTests" runstate="Runnable" seed="1785100114" result="Passed" start-time="2026-11-21 15:42:02Z" end-time="2026-11-21 15:42:02Z" duration="0.002108" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
