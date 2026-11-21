@@ -105,14 +105,31 @@ namespace SushiWorkshop
             if (camera == null || !camera.pixelRect.Contains(screenPoint)) return -1;
             var hits = Physics.RaycastAll(camera.ScreenPointToRay(screenPoint), 50f);
             Array.Sort(hits,(a,b) => a.distance.CompareTo(b.distance));
+            SushiSlotPick closestStation = null;
+            float closestCenterSquared = float.PositiveInfinity;
             foreach (var hit in hits)
             {
                 var pick = hit.collider.GetComponent<SushiSlotPick>();
                 if (pick == null) continue;
-                station = pick.Station;
-                return pick.Index;
+                if (!pick.Station)
+                {
+                    // A conveyor slot, dish or sink in front still owns the click.
+                    if (closestStation == null) return pick.Index;
+                    break;
+                }
+
+                // Neighboring stations overlap in this camera view. Choose the tool underneath
+                // the pointer instead of letting the tall invisible box on the nearer row win.
+                Vector2 center = camera.WorldToScreenPoint(pick.transform.position);
+                float distanceSquared = (screenPoint - center).sqrMagnitude;
+                if (distanceSquared < closestCenterSquared)
+                {
+                    closestCenterSquared = distanceSquared;
+                    closestStation = pick;
+                }
             }
-            return -1;
+            station = closestStation != null;
+            return station ? closestStation.Index : -1;
         }
 
         public int RaycastSlot(Vector2 screenPoint) { return Mathf.Max(-1, Pick(screenPoint,out _)); }

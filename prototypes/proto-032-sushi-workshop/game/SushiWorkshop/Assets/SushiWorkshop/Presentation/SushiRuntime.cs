@@ -51,7 +51,8 @@ public sealed class SushiRuntime:MonoBehaviour {
         if(Input.GetKeyDown(KeyCode.S)) { Save(); return; }
         if(Input.GetKeyDown(KeyCode.M)) sounds.SetMusic(!sounds.MusicEnabled);
         if(session.State.Phase==Phase.Finished) return;
-        if(ReadPointer(Input.mousePosition, Input.GetMouseButtonDown(0), Input.GetMouseButton(0), Input.GetMouseButtonUp(0), Input.GetMouseButtonDown(1), Application.isFocused)) return;
+        hover=scene.Pick(Input.mousePosition,out hoverStation);
+        if(pressed!=-1) return;
         for(int i=0;i<6;i++) if(Input.GetKeyDown(KeyCode.Alpha1+i)) selected=i;
         if(Input.GetKeyDown(KeyCode.P)) { continuous=!continuous;clock=0; if(continuous && session.CanPrepare) Execute(()=>session.StartOrResume()); return; }
         if(Input.GetKeyDown(KeyCode.Return)) {Execute(()=>session.StartOrResume());return;}
@@ -86,9 +87,28 @@ public sealed class SushiRuntime:MonoBehaviour {
         if(baseSale) Execute(()=>session.QueueBaseSale(plate.Id,!plate.BaseSaleRequested));
         else Execute(()=>session.SetDeliverable(plate.Id,!plate.Deliverable));
     }
+    bool HandlePointerEvent(Event e, bool focused)
+    {
+        if(!focused || help || history || quit || e.type==EventType.Used) return false;
+        EventType raw=e.rawType;
+        if(raw==EventType.MouseLeaveWindow)
+        {
+            if(pressed!=-1) CancelGesture();
+            return false;
+        }
+        bool first = raw==EventType.MouseDown;
+        bool release = raw==EventType.MouseUp;
+        bool drag = raw==EventType.MouseDrag;
+        if(!(first || release || drag) || (e.button!=0 && !(first && e.button==1))) return false;
+        if(session.State.Phase==Phase.Finished) return false;
+        // OnGUI supplies the original coordinates of each edge, even for a whole flick in one frame.
+        Vector2 point = new Vector2(e.mousePosition.x, Screen.height-e.mousePosition.y);
+        return ReadPointer(point,first && e.button==0,drag,release,first && e.button==1,true);
+    }
     bool ReadPointer(Vector2 point, bool downNow, bool held, bool released, bool secondary, bool focused)
     {
         hover=scene.Pick(point,out hoverStation);
+        if(secondary && pressed!=-1) {CancelGesture();return true;}
         if(secondary && hover>=0 && !hoverStation) {CancelGesture(); selected=hover; TogglePlate(hover,true); return true;}
         if(downNow)
         {
@@ -98,7 +118,7 @@ public sealed class SushiRuntime:MonoBehaviour {
         if(pressed==-1) return false;
         if(!focused){CancelGesture();return true;}
         bool moved=(point-down).sqrMagnitude > Mathf.Pow(Mathf.Max(5,Screen.height*.012f),2);
-        if(held && pressed>=0 && pressedStation && moved && session.CanPrepare &&
+        if((held || released) && pressed>=0 && pressedStation && moved && session.CanPrepare &&
            session.State.Stations[pressed]!=StationKind.None)
         {
             carried=pressed;scene.CarryTool(carried,point);
@@ -126,7 +146,9 @@ public sealed class SushiRuntime:MonoBehaviour {
     void Reset(OrderKind choice){session=Session.CreatePrototype(choice);order=choice;selected=0;CancelGesture();continuous=false;notice="新一轮："+Rules.OrderName(choice)+"。保存旧局前可使用S；新局第一次合法操作将更新安全点。";}
     bool Save(bool show=true){bool ok=saves.Save(session.ExportSnapshot(),x=>Session.ValidateSnapshot(x,out _),out var result);if(show||!ok)notice=result;Debug.Log("SAVE_CHECKPOINT project=032 ok="+ok+" step="+session.State.Step);return ok;}
     void Load(){if(saves.TryLoad(x=>Session.ValidateSnapshot(x,out _),out var snapshot,out var message)&&Session.TryRestore(snapshot,out var restored,out _)){session=restored;order=snapshot.Order.Kind;continuous=false;CancelGesture();}notice=message;Debug.Log("LOAD_CHECKPOINT project=032 message="+message+" step="+session.State.Step+" cash="+session.State.Wallet);}
-    void OnGUI(){if(session==null)return;Ui.Begin();var s=session.State;
+    void OnGUI(){if(session==null)return;
+        if(HandlePointerEvent(Event.current,Application.isFocused)) Event.current.Use();
+        Ui.Begin();var s=session.State;
         GUI.enabled=!help&&!quit&&!history;
         Ui.Box(new Rect(0,0,1280,84),Ui.Ink);GUI.Label(new Rect(24,12,660,40),"回转寿司工坊  /  一盘的下一站",Ui.Title);
         GUI.Label(new Rect(710,20,550,34),"资金 "+s.Wallet+"  ·  步数 "+s.Step+" / "+s.StepLimit+"  ·  改站 "+s.AdjustmentsLeft,Ui.Title);

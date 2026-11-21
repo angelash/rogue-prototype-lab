@@ -1,12 +1,12 @@
 # 回转寿司工坊：Unity首次可玩纵切
 
-## 当前版本 · 厨房台面 0.3.0
+## 当前版本 · 厨房台面 0.3.1
 
 准备时按住内圈的加工工具，拖到目标工位或对应轨道槽再松手。工具随鼠标抬起，空槽接收，取消、落回源位、放到桌外都不扣资金。点左边的净盘投一份米料，点水槽或脏盘洗一盘。点外圈上的盘切换交付和保留，右键切换基础出售。
 
-[操作、设备方案和验证记录](../../../../docs/development/proto-032/2026-11-21-direct-play.md)。
+[0.3.1 快速拖动与验证](../../../../docs/development/proto-032/2026-11-22-quick-drag.md) · [完整操作与设备方案](../../../../docs/development/proto-032/2026-11-21-direct-play.md)。
 
-在本工程目录运行以下 PowerShell 命令可重建 Windows 正式包。产出位于 `Builds/DirectPlay-0.3-Win64/`。
+在本工程目录运行以下 PowerShell 命令可重建 Windows 正式包。产出位于 `Builds/DirectPlay-0.3.1-Win64/`。
 
 ```powershell
 & "D:\Program files\2022.3.62f3c1\Editor\Unity.exe" -batchmode -quit -projectPath $PWD.Path -executeMethod PrototypeBuild.Editor.ProjectBuilder.BuildWindows -logFile build-directplay.log

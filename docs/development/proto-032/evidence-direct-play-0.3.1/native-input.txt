@@ -1,0 +1,3 @@
+PLAYER_READY project=032 rules=0.2.0 font=True
+SAVE_CHECKPOINT project=032 ok=True step=0
+GAME_COMMAND project=032 ok=True frame=1614 step=0 cash=16 order=0 phase=Preparation reason=完成

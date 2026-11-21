@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="33" result="Passed" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-21 16:17:09Z" end-time="2026-11-21 16:17:11Z" duration="2.2867612">
+  <test-suite type="TestSuite" id="1000" name="Sushi Workshop Prototype" fullname="Sushi Workshop Prototype" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-11-21 16:17:09Z" end-time="2026-11-21 16:17:11Z" duration="2.286761" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties />
+    <test-suite type="Assembly" id="1039" name="SushiWorkshop.Tests.EditMode.dll" fullname="F:/workspace/rogue-prototype-lab/prototypes/proto-032-sushi-workshop/game/SushiWorkshop/Library/ScriptAssemblies/SushiWorkshop.Tests.EditMode.dll" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-11-21 16:17:10Z" end-time="2026-11-21 16:17:11Z" duration="1.169424" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="67616" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+      </properties>
+      <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+      <test-suite type="TestSuite" id="1040" name="SushiWorkshop" fullname="SushiWorkshop" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-11-21 16:17:10Z" end-time="2026-11-21 16:17:11Z" duration="1.167541" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+        <test-suite type="TestSuite" id="1041" name="Tests" fullname="SushiWorkshop.Tests" runstate="Runnable" testcasecount="33" result="Passed" start-time="2026-11-21 16:17:10Z" end-time="2026-11-21 16:17:11Z" duration="1.166597" total="33" passed="33" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+          <test-suite type="TestFixture" id="1001" name="DirectInteractionTests" fullname="SushiWorkshop.Tests.DirectInteractionTests" classname="SushiWorkshop.Tests.DirectInteractionTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-21 16:17:10Z" end-time="2026-11-21 16:17:10Z" duration="0.375110" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+]]></output>
+            <test-case id="1002" name="BothRowsPickTheVisibleToolWhereTheirBoxesOverlap" fullname="SushiWorkshop.Tests.DirectInteractionTests.BothRowsPickTheVisibleToolWhereTheirBoxesOverlap" methodname="BothRowsPickTheVisibleToolWhereTheirBoxesOverlap" classname="SushiWorkshop.Tests.DirectInteractionTests" runstate="Runnable" seed="536699666" result="Passed" start-time="2026-11-21 16:16:59Z" end-time="2026-11-21 16:17:00Z" duration="0.249821" asserts="0">
+              <properties />
+              <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+            </test-case>
+            <test-case id="1003" name="RapidDropUsesBothEventPositionsWithoutANewFrameOrDragSample" fullname="SushiWorkshop.Tests.DirectInteractionTests.RapidDropUsesBothEventPositionsWithoutANewFrameOrDragSample" methodname="RapidDropUsesBothEventPositionsWithoutANewFrameOrDragSample" classname="SushiWorkshop.Tests.DirectInteractionTests" runstate="Runnable" seed="1668287098" result="Passed" start-time="2026-11-21 16:17:05Z" end-time="2026-11-21 16:17:05Z" duration="0.455558" asserts="0">
+              <properties />
+              <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=032 ok=True step=0
+GAME_COMMAND project=032 ok=True frame=8 step=0 cash=16 order=0 phase=Preparation reason=完成
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+            </test-case>
+            <test-case id="1004" name="ScreenDragReturnsToolOffTableAndInstallsItInAnEmptyStation" fullname="SushiWorkshop.Tests.DirectInteractionTests.ScreenDragReturnsToolOffTableAndInstallsItInAnEmptyStation" methodname="ScreenDragReturnsToolOffTableAndInstallsItInAnEmptyStation" classname="SushiWorkshop.Tests.DirectInteractionTests" runstate="Runnable" seed="1898967529" result="Passed" start-time="2026-11-21 16:17:10Z" end-time="2026-11-21 16:17:10Z" duration="0.316340" asserts="0">
+              <properties />
+              <output><![CDATA[There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+SAVE_CHECKPOINT project=032 ok=True step=0
+GAME_COMMAND project=032 ok=True frame=8 step=0 cash=16 order=0 phase=Preparation reason=完成
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+There are 2 audio listeners in the scene. Please ensure there is always exactly one audio listener in the scene.
+GfxDevice renderer is null. Unity cannot update the Ambient Probe and Reflection Probes that the SkyManager generates. Run the Editor without the -nographics argument or generate lighting for your scene.
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1005" name="PersistenceTests" fullname="SushiWorkshop.Tests.PersistenceTests" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-21 16:17:10Z" end-time="2026-11-21 16:17:11Z" duration="0.668740" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1009" name="CorruptPrimaryFallsBackToLastValidBackup" fullname="SushiWorkshop.Tests.PersistenceTests.CorruptPrimaryFallsBackToLastValidBackup" methodname="CorruptPrimaryFallsBackToLastValidBackup" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" seed="1576041338" result="Passed" start-time="2026-11-21 16:17:10Z" end-time="2026-11-21 16:17:11Z" duration="0.125834" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1008" name="InterruptedCommitDoesNotReplaceCurrent" fullname="SushiWorkshop.Tests.PersistenceTests.InterruptedCommitDoesNotReplaceCurrent" methodname="InterruptedCommitDoesNotReplaceCurrent" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" seed="497750579" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.045232" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1010" name="InvalidDomainStateFallsBackRatherThanApplying" fullname="SushiWorkshop.Tests.PersistenceTests.InvalidDomainStateFallsBackRatherThanApplying" methodname="InvalidDomainStateFallsBackRatherThanApplying" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" seed="1520470388" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.084733" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1006" name="InvalidNewSnapshotDoesNotCommit" fullname="SushiWorkshop.Tests.PersistenceTests.InvalidNewSnapshotDoesNotCommit" methodname="InvalidNewSnapshotDoesNotCommit" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" seed="638408216" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.035953" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1007" name="RoundTripReturnsCommittedValues" fullname="SushiWorkshop.Tests.PersistenceTests.RoundTripReturnsCommittedValues" methodname="RoundTripReturnsCommittedValues" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" seed="2007561486" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.052160" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1014" name="SaveAfterBackupRecoveryPreservesThatBackupWhenPrimaryIsInvalid" fullname="SushiWorkshop.Tests.PersistenceTests.SaveAfterBackupRecoveryPreservesThatBackupWhenPrimaryIsInvalid" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.256234" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1012" name="SaveAfterBackupRecoveryPreservesThatBackupWhenPrimaryIsInvalid(False)" fullname="SushiWorkshop.Tests.PersistenceTests.SaveAfterBackupRecoveryPreservesThatBackupWhenPrimaryIsInvalid(False)" methodname="SaveAfterBackupRecoveryPreservesThatBackupWhenPrimaryIsInvalid" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" seed="2030542956" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.149036" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1013" name="SaveAfterBackupRecoveryPreservesThatBackupWhenPrimaryIsInvalid(True)" fullname="SushiWorkshop.Tests.PersistenceTests.SaveAfterBackupRecoveryPreservesThatBackupWhenPrimaryIsInvalid(True)" methodname="SaveAfterBackupRecoveryPreservesThatBackupWhenPrimaryIsInvalid" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" seed="1948462614" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.104298" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1011" name="UnknownSchemaDoesNotConsumePendingOrInventState" fullname="SushiWorkshop.Tests.PersistenceTests.UnknownSchemaDoesNotConsumePendingOrInventState" methodname="UnknownSchemaDoesNotConsumePendingOrInventState" classname="SushiWorkshop.Tests.PersistenceTests" runstate="Runnable" seed="846407221" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.061125" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1015" name="SessionTests" fullname="SushiWorkshop.Tests.SessionTests" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" testcasecount="22" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.116566" total="22" passed="22" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1025" name="InsufficientIngredientFundsLeaveAvailableCleanPlateAndMoneyUntouched" fullname="SushiWorkshop.Tests.SessionTests.InsufficientIngredientFundsLeaveAvailableCleanPlateAndMoneyUntouched" methodname="InsufficientIngredientFundsLeaveAvailableCleanPlateAndMoneyUntouched" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1116802018" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.007214" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1024" name="InvalidActionsAndDuplicateCommandsNeverSpendTwiceOrDestroyStations" fullname="SushiWorkshop.Tests.SessionTests.InvalidActionsAndDuplicateCommandsNeverSpendTwiceOrDestroyStations" methodname="InvalidActionsAndDuplicateCommandsNeverSpendTwiceOrDestroyStations" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="2109938979" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.005563" asserts="0">
+              <properties />
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1038" name="RestoreRejectsStateThatCannotBeProducedByItsCommands" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" testcasecount="11" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.022827" total="11" passed="11" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1027" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;wallet&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;wallet&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="855720517" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.003024" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1028" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;balanced-wallet&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;balanced-wallet&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1266200672" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.000715" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1029" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;free-clean&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;free-clean&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1251558700" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.000530" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1030" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;duplicate-plate&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;duplicate-plate&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="362862791" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.000343" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1031" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;boundary&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;boundary&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="192045806" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.000778" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1032" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;finished&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;finished&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="653620766" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.000458" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1033" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;order&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;order&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="780189389" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.003520" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1034" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;wait&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;wait&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="883580503" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.000718" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1035" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;event&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;event&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="672499165" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.001035" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1036" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;duplicate-command&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;duplicate-command&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1501714103" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.000551" asserts="0">
+                <properties />
+              </test-case>
+              <test-case id="1037" name="RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;version&quot;)" fullname="SushiWorkshop.Tests.SessionTests.RestoreRejectsStateThatCannotBeProducedByItsCommands(&quot;version&quot;)" methodname="RestoreRejectsStateThatCannotBeProducedByItsCommands" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1525256520" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.000373" asserts="0">
+                <properties />
+              </test-case>
+            </test-suite>
+            <test-case id="1016" name="SUS_A01_SameStationsExposeMutuallyExclusiveOrdersAndReplayIndependently" fullname="SushiWorkshop.Tests.SessionTests.SUS_A01_SameStationsExposeMutuallyExclusiveOrdersAndReplayIndependently" methodname="SUS_A01_SameStationsExposeMutuallyExclusiveOrdersAndReplayIndependently" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="931803090" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.016889" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1018" name="SUS_A02_CleanPlateSplitIsAtomicAndNewPlateWaitsUntilFollowingStep" fullname="SushiWorkshop.Tests.SessionTests.SUS_A02_CleanPlateSplitIsAtomicAndNewPlateWaitsUntilFollowingStep" methodname="SUS_A02_CleanPlateSplitIsAtomicAndNewPlateWaitsUntilFollowingStep" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1173765622" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.005006" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1019" name="SUS_A02_NoCleanPlateSplitPreservesOriginalFoodMoneyAndSixEntities" fullname="SushiWorkshop.Tests.SessionTests.SUS_A02_NoCleanPlateSplitPreservesOriginalFoodMoneyAndSixEntities" methodname="SUS_A02_NoCleanPlateSplitPreservesOriginalFoodMoneyAndSixEntities" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1610380364" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.013963" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1020" name="SUS_A03_RetainedMatchingPlateNeedsNextCircleMarkAndDirtyPlateNeedsPaidWash" fullname="SushiWorkshop.Tests.SessionTests.SUS_A03_RetainedMatchingPlateNeedsNextCircleMarkAndDirtyPlateNeedsPaidWash" methodname="SUS_A03_RetainedMatchingPlateNeedsNextCircleMarkAndDirtyPlateNeedsPaidWash" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="972894878" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.006160" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1021" name="SUS_A04_MissingRollingStationAndReducedFundsCanUseThreeExplicitRescues" fullname="SushiWorkshop.Tests.SessionTests.SUS_A04_MissingRollingStationAndReducedFundsCanUseThreeExplicitRescues" methodname="SUS_A04_MissingRollingStationAndReducedFundsCanUseThreeExplicitRescues" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="286044995" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.009188" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1022" name="SUS_A05_FinalStepDeliveryPrecedesTimeoutAndRoundEndsExactlyOnce" fullname="SushiWorkshop.Tests.SessionTests.SUS_A05_FinalStepDeliveryPrecedesTimeoutAndRoundEndsExactlyOnce" methodname="SUS_A05_FinalStepDeliveryPrecedesTimeoutAndRoundEndsExactlyOnce" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1266994563" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.003143" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1023" name="SUS_A05_TimeoutProvidesCauseAndRetryIsFreshIndependentRound" fullname="SushiWorkshop.Tests.SessionTests.SUS_A05_TimeoutProvidesCauseAndRetryIsFreshIndependentRound" methodname="SUS_A05_TimeoutProvidesCauseAndRetryIsFreshIndependentRound" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="2143343093" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.007177" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1026" name="ValidBoundaryAndFinishedSnapshotsRestoreWithoutRewardsOrFreeCleaning" fullname="SushiWorkshop.Tests.SessionTests.ValidBoundaryAndFinishedSnapshotsRestoreWithoutRewardsOrFreeCleaning" methodname="ValidBoundaryAndFinishedSnapshotsRestoreWithoutRewardsOrFreeCleaning" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1712187260" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.008407" asserts="0">
+              <properties />
+            </test-case>
+            <test-case id="1017" name="WholeOrderHasReachableTwoPortionProductionTrace" fullname="SushiWorkshop.Tests.SessionTests.WholeOrderHasReachableTwoPortionProductionTrace" methodname="WholeOrderHasReachableTwoPortionProductionTrace" classname="SushiWorkshop.Tests.SessionTests" runstate="Runnable" seed="1227627579" result="Passed" start-time="2026-11-21 16:17:11Z" end-time="2026-11-21 16:17:11Z" duration="0.003023" asserts="0">
+              <properties />
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
