@@ -5,6 +5,38 @@ namespace SnakeHatchery.Tests
 {
     public sealed class SessionTests
     {
+        [Test]
+        public void FloorStrokeCrossesTileSeamsAndStopsOutsideTheBoard()
+        {
+            var type = System.Type.GetType("SnakeHatchery.SnakeSceneView, Assembly-CSharp", true);
+            var host = new UnityEngine.GameObject("floor-pick-test");
+            try
+            {
+                var camera = host.AddComponent<UnityEngine.Camera>();
+                camera.pixelRect = new UnityEngine.Rect(0, 0, 640, 480);
+                camera.orthographic = true;
+                camera.orthographicSize = 6;
+                camera.transform.position = UnityEngine.Vector3.up * 8;
+                camera.transform.rotation = UnityEngine.Quaternion.Euler(90, 0, 0);
+                var view = host.AddComponent(type);
+                type.GetField("camera", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)
+                    .SetValue(view, camera);
+                var cell = type.GetMethod("CellPosition");
+                var start = (UnityEngine.Vector3)cell.Invoke(view, new object[] { 0, 0 });
+                var next = (UnityEngine.Vector3)cell.Invoke(view, new object[] { 1, 0 });
+                var pick = type.GetMethod("TryPick");
+                foreach (float t in new[] { .48f, .52f, -.52f })
+                {
+                    UnityEngine.Vector2 point = camera.WorldToScreenPoint(start + (next - start) * t + UnityEngine.Vector3.up * .12f);
+                    object[] args = { point, -1, -1 };
+                    bool inside = (bool)pick.Invoke(view, args);
+                    Assert.AreEqual(t >= 0f, inside);
+                    if (inside) { Assert.AreEqual(t < .5f ? 0 : 1, args[1]); Assert.AreEqual(0, args[2]); }
+                }
+            }
+            finally { UnityEngine.Object.DestroyImmediate(host); }
+        }
+
         private static void Ok(CommandResult result) { Assert.IsTrue(result.Success,result.Reason); }
         private static void Walk(Session s,params Direction[] directions) { foreach(Direction d in directions){Ok(s.Move(d));Assert.AreEqual(Phase.Active,s.State.Phase,"unexpected collision");} }
         private static void AssertConserved(Session s)
