@@ -72,6 +72,7 @@ namespace SushiWorkshop
                 var collider = proxy.AddComponent<BoxCollider>();
                 collider.size = new Vector3(.82f, .5f, .82f);
                 proxy.AddComponent<SushiSlotPick>().Index = i;
+                AddWorkPick("ToolPick", StationPosition(i) + Vector3.up * .21f, new Vector3(.77f,.48f,.66f), i, true);
             }
         }
 
@@ -87,17 +88,45 @@ namespace SushiWorkshop
             return camera == null ? Vector3.zero : camera.WorldToScreenPoint(SlotPosition(slot) + Vector3.up * .37f);
         }
 
-        public int RaycastSlot(Vector2 screenPoint)
+        public const int RiceStack = -2, WashBasin = -3;
+
+        void AddWorkPick(string name, Vector3 position, Vector3 size, int index, bool station)
         {
-            if (camera == null) return -1;
-            RaycastHit[] hits = Physics.RaycastAll(camera.ScreenPointToRay(screenPoint), 50f);
-            Array.Sort(hits, (a, b) => a.distance.CompareTo(b.distance));
-            foreach (RaycastHit hit in hits)
+            Transform proxy = Empty(name, childRoot, position);
+            proxy.gameObject.AddComponent<BoxCollider>().size = size;
+            var pick = proxy.gameObject.AddComponent<SushiSlotPick>();
+            pick.Index = index;
+            pick.Station = station;
+        }
+
+        public int Pick(Vector2 screenPoint, out bool station)
+        {
+            station = false;
+            if (camera == null || !camera.pixelRect.Contains(screenPoint)) return -1;
+            var hits = Physics.RaycastAll(camera.ScreenPointToRay(screenPoint), 50f);
+            Array.Sort(hits,(a,b) => a.distance.CompareTo(b.distance));
+            foreach (var hit in hits)
             {
-                SushiSlotPick pick = hit.collider.GetComponent<SushiSlotPick>();
-                if (pick != null) return pick.Index;
+                var pick = hit.collider.GetComponent<SushiSlotPick>();
+                if (pick == null) continue;
+                station = pick.Station;
+                return pick.Index;
             }
             return -1;
+        }
+
+        public int RaycastSlot(Vector2 screenPoint) { return Mathf.Max(-1, Pick(screenPoint,out _)); }
+
+        public void CarryTool(int slot, Vector2 screenPoint)
+        {
+            var plane = new Plane(Vector3.up, Vector3.up * 1.25f);
+            var ray = camera.ScreenPointToRay(screenPoint);
+            if (plane.Raycast(ray,out float distance)) stationRoots[slot].position = ray.GetPoint(distance);
+        }
+
+        public void ReturnTool(int slot)
+        {
+            if (slot >= 0) stationRoots[slot].position = StationPosition(slot);
         }
 
         public void Render(Session session, int selectedSlot = -1)
@@ -336,6 +365,9 @@ namespace SushiWorkshop
         {
             RoundedBox("WashBasin", childRoot, new Vector3(-3.2f, 1.075f, .28f), new Vector3(.65f, .14f, 1.02f), .10f, "steel");
             RoundedBox("BasinWater", childRoot, new Vector3(-3.2f, 1.151f, .28f), new Vector3(.49f, .017f, .81f), .08f, "customer");
+            AddWorkPick("RiceStackPick", new Vector3(-3.22f,1.22f,1.37f), new Vector3(.66f,.52f,.68f), RiceStack, false);
+            AddWorkPick("SinkPick", new Vector3(-3.2f,1.19f,.28f), new Vector3(.65f,.3f,1.02f), WashBasin, false);
+            AddWorkPick("DirtyPick", new Vector3(-3.22f,1.20f,-.82f), new Vector3(.64f,.45f,.64f), WashBasin, false);
             cleanStack = Empty("CleanPlateStack", childRoot, new Vector3(-3.22f, 1.07f, 1.37f));
             dirtyStack = Empty("DirtyPlateStack", childRoot, new Vector3(-3.22f, 1.07f, -.82f));
             for (int i = 0; i < 6; i++)
@@ -632,5 +664,6 @@ namespace SushiWorkshop
     public sealed class SushiSlotPick : MonoBehaviour
     {
         public int Index;
+        public bool Station;
     }
 }
